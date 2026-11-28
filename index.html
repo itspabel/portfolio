@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>pabel@pabel.dev: ~</title>
+<meta name="description" content="Pabel is a web developer, Android app maker, photographer and traveller from Bangladesh. The full portfolio is on its way.">
+<meta name="theme-color" content="#04070a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2304070a'/%3E%3Cpath d='M14 20l14 12-14 12' fill='none' stroke='%2339ff88' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M34 46h18' stroke='%2339ff88' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--gl:57,255,136;--ln:#17321f;--cd:#0e2a19;--cm:#144a2a;--bg:#04070a;--panel:#070d12;--g:#39ff88;--g2:#1fae5c;--dim:#6f8f7d;--amb:#ffc857;--cy:#5ce1ff;--rd:#ff5f56;--ink:#c9f5dc;--mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:15px;line-height:1.55;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));
+background-image:radial-gradient(70vmax 50vmax at 50% 0,rgba(var(--gl),.08),transparent 70%)}
+.win{width:min(960px,100%);height:min(88vh,820px);background:var(--panel);border:1px solid var(--ln);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 0 0 1px #000,0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(var(--gl),.08);position:relative}
+.win::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+.bar{display:flex;align-items:center;gap:8px;padding:11px 14px;background:#0a1318;border-bottom:1px solid var(--ln);flex:none}
+.bar i{width:12px;height:12px;border-radius:50%;background:var(--rd)}
+.bar i:nth-child(2){background:var(--amb)}.bar i:nth-child(3){background:var(--g2)}
+.bar span{margin-left:10px;color:var(--dim);font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#term{flex:1;overflow-y:auto;padding:16px 18px;scrollbar-width:thin;scrollbar-color:var(--ln) transparent;text-shadow:0 0 6px rgba(var(--gl),.25)}
+.ln{white-space:pre-wrap;word-break:break-word;min-height:1.55em}
+.ps{color:var(--g);font-weight:700}.pa{color:var(--cy)}
+.ok{color:var(--g)}.wt{color:var(--amb)}.dm{color:var(--dim)}.cy{color:var(--cy)}.am{color:var(--amb)}
+pre.ln{font-family:inherit;color:var(--g);font-size:clamp(7px,2.55vw,15px);line-height:1.15;text-shadow:0 0 10px rgba(var(--gl),.5);white-space:pre;margin:4px 0}
+a{color:var(--cy);text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--g)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.cur{display:inline-block;width:.6em;height:1.1em;background:var(--g);vertical-align:text-bottom;margin-left:1px;animation:bl 1s steps(1) infinite}
+#prompt{display:flex;gap:.6ch;align-items:center}
+#prompt.hide{display:none}
+#cmd{display:block;width:100%;position:relative;caret-shape:block;background:none;border:0;color:var(--ink);font:inherit;caret-color:var(--g);outline:none;text-shadow:inherit}
+.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:8px 10px;border-top:1px solid var(--ln);background:#0a1318;flex:none}
+.chips button{font:inherit;font-size:clamp(9px,2.6vw,12px);line-height:1;color:var(--g);background:transparent;border:1px solid var(--ln);border-radius:5px;padding:7px 2px;cursor:pointer;text-align:center;white-space:nowrap;overflow:hidden;transition:background .15s,border-color .15s}
+.chips button:hover{background:rgba(var(--gl),.1);border-color:var(--g2)}
+.row{display:grid;grid-template-columns:24ch 1fr;gap:0 2ch}
+.pj{display:grid;grid-template-columns:16ch 1fr;gap:0 2ch;margin:2px 0}
+.sk{display:flex;align-items:center;gap:12px;margin:5px 0}
+.sk svg{width:30px;height:30px;flex:none;fill:none;stroke:var(--g);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;overflow:visible;filter:drop-shadow(0 0 4px rgba(var(--gl),.5))}
+.sk:nth-child(even) svg{stroke:var(--amb);filter:drop-shadow(0 0 4px rgba(255,200,87,.5))}
+.cells{display:inline-flex;gap:2px;vertical-align:middle;padding:3px;border:1px solid var(--ln);border-radius:4px;background:#050b0e}
+.cells i{width:6px;height:14px;border-radius:1px;background:var(--cd);animation:wave 2.2s ease-in-out infinite;animation-delay:calc(var(--i)*75ms)}
+.sp{display:inline-block;width:1ch;text-align:center}
+@keyframes wave{0%,55%,100%{background:var(--cd);box-shadow:none}12%{background:var(--g);box-shadow:0 0 10px var(--g)}28%{background:var(--g2);box-shadow:0 0 4px rgba(var(--gl),.4)}42%{background:var(--cm);box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.cells i:nth-child(-n+10){background:var(--g2)}}
+@media (max-width:640px){.cells i{width:5px}}
+.inw{position:relative;flex:1;min-width:0}
+.gh{position:absolute;left:0;top:0;white-space:pre;color:var(--dim);opacity:.6;pointer-events:none;overflow:hidden;max-width:100%}
+.gh i{visibility:hidden;font-style:normal}
+.bar .clk{margin-left:auto;flex:none;font-size:.75rem;color:var(--g2)}
+.cmdlink{cursor:pointer}.cmdlink:hover{text-decoration:underline}
+::selection{background:var(--g);color:#000}
+.a-code path{stroke-dasharray:30;animation:draw 3.2s ease-in-out infinite}
+.a-code path:nth-child(3){animation-delay:.25s}
+.a-phone .pu{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+.a-phone .bp{animation:sl 2.4s ease-in-out infinite}
+.a-cam .ap{transform-box:fill-box;transform-origin:center;animation:sp 6s linear infinite}
+.a-compass .nd{transform-box:fill-box;transform-origin:center;animation:sw 4s ease-in-out infinite}
+@keyframes bl{50%{opacity:0}}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes draw{0%{stroke-dashoffset:30}40%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-30}}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.4);opacity:0}}
+@keyframes sl{50%{transform:translateY(-5px)}}
+@keyframes sw{0%,100%{transform:rotate(-35deg)}50%{transform:rotate(55deg)}}
+@media (max-width:640px){
+  body{padding:0;font-size:13.5px}
+  .win{height:100dvh;border-radius:0;border:0}
+  .row,.pj{grid-template-columns:1fr}
+  .pj .dm{margin-bottom:6px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="win" onclick="if(!getSelection().toString())document.getElementById('cmd').focus({preventScroll:true})">
+  <div class="bar"><i></i><i></i><i></i><span>pabel@pabel.dev: ~</span><span class="clk" id="clk"></span></div>
+  <div id="term" role="log" aria-live="polite">
+    <noscript><div class="ln">Pabel | web developer, Android app maker, photographer, traveller. Portfolio coming soon. GitHub: <a href="https://github.com/itspabel">github.com/itspabel</a></div></noscript>
+    <div id="prompt" class="ln hide"><span><span class="ps">pabel@pabel.dev</span>:<span class="pa">~</span>$</span><span class="inw"><span class="gh" id="gh" aria-hidden="true"></span><input id="cmd" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Terminal command"></span></div>
+  </div>
+  <div class="chips" id="chips" aria-label="Quick commands"></div>
+</div>
+
+<script>
+(()=>{
+const term=document.getElementById('term'),prompt=document.getElementById('prompt'),input=document.getElementById('cmd'),chips=document.getElementById('chips');
+const fast=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sleep=ms=>new Promise(r=>setTimeout(r,fast||skip?0:ms));
+let busy=true,hist=[],hi=0,skip=false;const T0=Date.now();
+
+const IC={
+code:'<svg class="a-code" viewBox="0 0 32 28"><path d="M9 6 3 14l6 8"/><path d="M23 6l6 8-6 8"/><path d="M18 4l-4 20"/></svg>',
+phone:'<svg class="a-phone" viewBox="0 0 32 32"><rect x="8" y="2" width="16" height="28" rx="3.5"/><path class="bp" d="M13 26h6"/><circle class="pu" cx="16" cy="14" r="2.5"/><circle cx="16" cy="14" r="2.5"/></svg>',
+cam:'<svg class="a-cam" viewBox="0 0 32 32"><path d="M4 11.5A2.5 2.5 0 0 1 6.5 9H10l2-3h8l2 3h3.5a2.5 2.5 0 0 1 2.5 2.5v13A2.5 2.5 0 0 1 25.5 27h-19A2.5 2.5 0 0 1 4 24.5z"/><circle cx="16" cy="17" r="5.5"/><g class="ap"><path d="M16 14.5v5M13.8 15.7l4.4 2.6M13.8 18.3l4.4-2.6"/></g></svg>',
+compass:'<svg class="a-compass" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5"/><path d="M16 4.5v2M16 25.5v2M4.5 16h2M25.5 16h2"/><g class="nd"><path d="M20.5 11.5 18 18l-6.5 2.5L14 14z"/></g></svg>'};
+
+const BANNER=String.raw` ____    _    ____  _____ _
+|  _ \  / \  | __ )| ____| |
+| |_) |/ _ \ |  _ \|  _| | |
+|  __// ___ \| |_) | |___| |___
+|_|  /_/   \_\____/|_____|_____|`;
+
+function add(html,cls,tag){const d=document.createElement(tag||'div');d.className='ln '+(cls||'');d.innerHTML=html;term.insertBefore(d,prompt);term.scrollTop=term.scrollHeight;return d}
+async function typeCmd(c){
+  const d=add('<span class="ps">pabel@pabel.dev</span>:<span class="pa">~</span>$ <span class="t"></span><span class="cur"></span>');
+  const s=d.querySelector('.t');
+  for(const ch of c){s.textContent+=ch;await sleep(28+Math.random()*40)}
+  await sleep(220);d.querySelector('.cur').remove();
+}
+const FR=['⠋','⠙','⠹','⠸','⠼','⠴','⠦','⠧','⠇','⠏'];
+function liveBar(){
+  const d=add('<span class="wt sp">⠋</span> <span class="cells">'+Array.from({length:24},(_,i)=>`<i style="--i:${i}"></i>`).join('')+'</span>');
+  const t=add('<span class="dm">└ </span><span class="tk">compiling pages</span><span class="dm up"></span>','am');
+  if(fast)return;
+  const sp=d.querySelector('.sp'),tk=t.querySelector('.tk'),up=t.querySelector('.up');
+  const tasks=['compiling pages','tuning animations','wiring up projects','writing the final copy','polishing details'];
+  const t0=Date.now();let f=0,n=0,last=0;
+  const iv=setInterval(()=>{
+    if(!d.isConnected){clearInterval(iv);return}
+    sp.textContent=FR[f++%FR.length];
+    const sec=Math.floor((Date.now()-t0)/1000);
+    up.textContent=' ('+sec+'s)';
+    if(Date.now()-last>1900){last=Date.now();tk.textContent=tasks[n++%tasks.length]}
+  },90);
+}
+const P=async(h,c,ms=70)=>{add(h,c);await sleep(ms)};
+
+const esc=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let mode=null;
+const THEMES={
+green:{g:'#39ff88',g2:'#1fae5c',gl:'57,255,136',ln:'#17321f',cd:'#0e2a19',cm:'#144a2a',ink:'#c9f5dc',dim:'#6f8f7d',cy:'#5ce1ff'},
+amber:{g:'#ffb000',g2:'#b37a00',gl:'255,176,0',ln:'#3a2a0a',cd:'#2e2208',cm:'#4a3610',ink:'#ffe9bd',dim:'#9a8556',cy:'#7fd6ff'},
+cyan:{g:'#5ce1ff',g2:'#2a9fbf',gl:'92,225,255',ln:'#0f2f3a',cd:'#0c2530',cm:'#123a4a',ink:'#d2f6ff',dim:'#6a919c',cy:'#ffe08a'},
+pink:{g:'#ff5fa2',g2:'#c23b78',gl:'255,95,162',ln:'#3a1228',cd:'#2e0d1f',cm:'#4a1632',ink:'#ffd9ea',dim:'#9a6c82',cy:'#8ad7ff'},
+mono:{g:'#f2f2f2',g2:'#9a9a9a',gl:'255,255,255',ln:'#2a2a2a',cd:'#1c1c1c',cm:'#333333',ink:'#e6e6e6',dim:'#8a8a8a',cy:'#bdbdbd'}};
+function applyTheme(n){const t=THEMES[n];if(!t)return false;const r=document.documentElement.style;Object.entries(t).forEach(([k,v])=>r.setProperty('--'+k,v));try{localStorage.setItem('pabel-theme',n)}catch(e){}return true}
+try{const sv=localStorage.getItem('pabel-theme');if(sv)applyTheme(sv)}catch(e){}
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+async function bar(label,ms=45){const d=add('');const W=16;for(let i=0;i<=W;i++){d.textContent=label+' ['+'#'.repeat(i)+'.'.repeat(W-i)+'] '+Math.round(i/W*100)+'%';term.scrollTop=term.scrollHeight;await sleep(ms)}d.classList.add('ok')}
+async function hexdump(n){for(let i=0;i<n;i++){let l='';for(let j=0;j<4;j++)l+=rnd(0,0xfffffff).toString(16).padStart(8,'0')+' ';await P('<span class="dm">'+l+'</span>',35)}}
+function matrix(){
+  return new Promise(res=>{
+    if(fast){add('matrix is disabled because reduced motion is on.','dm');return res()}
+    const win=document.querySelector('.win'),cv=document.createElement('canvas');
+    cv.style.cssText='position:absolute;inset:0;z-index:5;width:100%;height:100%;background:#000';
+    win.appendChild(cv);
+    const w=cv.width=win.clientWidth,h=cv.height=win.clientHeight,ctx=cv.getContext('2d');
+    const G=getComputedStyle(document.documentElement).getPropertyValue('--g').trim()||'#39ff88';const fs=16,cols=Math.floor(w/fs),drops=Array.from({length:cols},()=>rnd(-30,0));
+    const chars='01ABCDEFabcdef<>/{}[]$#%&*+=パベルハッカー';
+    let t0=Date.now();
+    const iv=setInterval(()=>{
+      ctx.fillStyle='rgba(0,0,0,.08)';ctx.fillRect(0,0,w,h);
+      ctx.font=fs+'px monospace';
+      drops.forEach((y,i)=>{
+        ctx.fillStyle=Math.random()>.97?'#ffffff':G;
+        ctx.fillText(chars[rnd(0,chars.length-1)],i*fs,y*fs);
+        drops[i]=y*fs>h&&Math.random()>.975?0:y+1;
+      });
+      ctx.fillStyle=G;ctx.font='13px monospace';ctx.fillText('press any key or tap to exit',14,h-14);
+      if(Date.now()-t0>9000)stop();
+    },55);
+    function stop(){clearInterval(iv);document.removeEventListener('keydown',stop);cv.removeEventListener('click',stop);cv.remove();res()}
+    setTimeout(()=>{document.addEventListener('keydown',stop);cv.addEventListener('click',stop)},400);
+  });
+}
+const COW=String.raw`        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||`;
+const FORTUNES=['It works on my machine.','There are only two hard things in computer science: cache invalidation, naming things and off-by-one errors.','A good programmer looks both ways before crossing a one-way street.','Weeks of coding can save you hours of planning.','Debugging is being the detective in a crime movie where you are also the murderer.','It is not a bug. It is an undocumented feature.','Have you tried turning it off and on again?'];
+const C={
+async help(){
+  const G=[
+   ['about Pabel',[['whoami','who is Pabel'],['status','portfolio build status'],['skills','what Pabel does'],['projects','apps built so far'],['repos','live list of public repos from GitHub'],['github','open the GitHub profile'],['contact','how to reach Pabel']]],
+   ['tools',[['visitor','what your browser reveals about you'],['encode <text>','base64, hex and binary'],['theme <name>','green, amber, cyan, pink or mono'],['history','commands you ran'],['clear','clear the screen (or Ctrl+L)'],['reboot','restart the system']]],
+   ['game',[['crack','guess the 3 digit vault code']]],
+   ['hacking simulations',[['hack','break into the mainframe'],['nmap','scan pabel.dev'],['ping','ping pabel.dev'],['matrix','enter the matrix']]],
+   ['developer simulations',[['deploy','ship it to production'],['npm install','install the portfolio'],['git log','commit history'],['neofetch','system info']]],
+   ['just for fun',[['coffee','fuel'],['cowsay <text>','a cow speaks'],['fortune','developer wisdom'],['sudo rm -rf /','dangerous (not really)'],['ssh root@pabel.dev','try your luck'],['vim','good luck leaving'],['hackerman','the real thing'],['ls, pwd, uname, date','the classics']]]];
+  await P('Tip: click any command to run it. Tab completes, Up and Down browse history.','dm');
+  for(const [t,rows] of G){add('');add('<span class="am">'+t+'</span>');rows.forEach(([a,b])=>{const d=add('<div class="row"><span class="ok"></span><span class="dm"></span></div>');const o=d.querySelector('.ok');o.textContent=a;o.classList.add('cmdlink');o.dataset.cmd=a.includes(' <')?a.split(' <')[0]:a.includes(',')?a.split(',')[0]:a;d.querySelector('.dm').textContent=b});await sleep(60)}
+  add('');add('<span class="dm">There is at least one secret left. Good luck finding it.</span>');
+},
+async theme(a){
+  const n=(a[0]||'').toLowerCase();
+  if(!n){await P('usage: theme <name>');await P('<span class="ok">green</span> <span class="am">amber</span> <span class="cy">cyan</span> <span style="color:#ff5fa2">pink</span> mono');return}
+  if(applyTheme(n))await P('theme set to <span class="ok">'+esc(n)+'</span>. It will be remembered on this device.');
+  else{const d=add('');d.textContent='theme: unknown theme. Try green, amber, cyan, pink or mono.';d.classList.add('am')}
+},
+async crack(){
+  const secret=[0,0,0].map(()=>rnd(0,9)).join(''),MAX=10;let tries=0;
+  await P('<span class="cy">[*]</span> vault.lock found. 3 digit code, '+MAX+' attempts.');
+  await P('<span class="dm">Each guess shows how many digits are in the right place and how many are right but misplaced. Type quit to leave.</span>');
+  mode=async v=>{
+    v=v.toLowerCase();
+    if(v==='quit'||v==='exit'){mode=null;add('Vault locked. The code was <span class="ok">'+secret+'</span>.');return}
+    if(!/^\d{3}$/.test(v)){add('Enter exactly 3 digits, or type quit.','am');return}
+    tries++;
+    let ex=0;const cs=Array(10).fill(0),cg=Array(10).fill(0);
+    for(let i=0;i<3;i++){if(v[i]===secret[i])ex++;else{cs[+secret[i]]++;cg[+v[i]]++}}
+    let mis=0;for(let d=0;d<10;d++)mis+=Math.min(cs[d],cg[d]);
+    if(ex===3){mode=null;await P('<span class="ok">[+] ACCESS GRANTED</span> in '+tries+(tries===1?' try':' tries')+'. '+(tries<=4?'Elite hacker.':'Not bad at all.'));return}
+    await P(v+'  <span class="ok">'+ex+' in place</span>, <span class="wt">'+mis+' misplaced</span>  <span class="dm">('+(MAX-tries)+' left)</span>');
+    if(tries>=MAX){mode=null;add('<span class="wt">[-] LOCKED OUT.</span> The code was <span class="ok">'+secret+'</span>.')}
+  };
+},
+async visitor(){
+  await P('Scanning your browser ...','dm',600);
+  const n=navigator,u=n.userAgentData;
+  const b=(n.userAgent.match(/(Edg|Chrome|Firefox|Safari)\/[\d.]+/g)||[]).pop()||'unknown';
+  const tz=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return 'unknown'}})();
+  [['browser',b],['platform',(u&&u.platform)||n.platform||'unknown'],['screen',screen.width+' x '+screen.height],['window',innerWidth+' x '+innerHeight],['language',n.language],['timezone',tz],['cpu cores',n.hardwareConcurrency||'unknown'],['touch screen','ontouchstart' in window?'yes':'no'],['prefers dark',matchMedia('(prefers-color-scheme: dark)').matches?'yes':'no'],['online',n.onLine?'yes':'no']].forEach(([a,v])=>{const d=add('<span class="ok"></span><span class="v"></span>');d.querySelector('.ok').textContent=a.padEnd(14);d.querySelector('.v').textContent=String(v)});
+  await sleep(100);
+  await P('<span class="dm">Every website can read this. Nothing here is stored or sent anywhere.</span>');
+},
+async encode(a){
+  const t=a.join(' ').slice(0,24);
+  if(!t){add('usage: encode hello','dm');return}
+  const by=[...new TextEncoder().encode(t)];
+  const rows=[['text',t],['base64',btoa(String.fromCharCode(...by))],['hex',by.map(x=>x.toString(16).padStart(2,'0')).join(' ')],['binary',by.slice(0,12).map(x=>x.toString(2).padStart(8,'0')).join(' ')+(by.length>12?' ...':'')]];
+  for(const [k,v] of rows){const d=add('<span class="cy"></span><span class="v"></span>');d.querySelector('.cy').textContent=k.padEnd(8);d.querySelector('.v').textContent=v;await sleep(120)}
+},
+async history(){
+  if(!hist.length){add('no history yet','dm');return}
+  hist.forEach((h,i)=>{const d=add('');d.textContent=String(i+1).padStart(3)+'  '+h});
+},
+async reboot(){
+  mode=null;
+  await P('Broadcast message: system is going down for reboot NOW','am',500);
+  await bar('stopping services');
+  C.clear();await sleep(400);
+  for(const m of ['kernel loaded','pabel.dev online','profile mounted'])await P('<span class="ok">[ OK ]</span> '+m,'',250);
+  await P('<span class="wt">[ .. ]</span> portfolio.service: still building');
+  await P('Type <span class="ok">help</span> to begin.','dm');
+},
+async repos(){
+  await P('fetching live data from api.github.com ...','dm',300);
+  try{
+    const r=await fetch('https://api.github.com/users/itspabel/repos?sort=pushed&per_page=12');
+    if(!r.ok)throw new Error('http '+r.status);
+    const j=await r.json();
+    if(!Array.isArray(j)||!j.length){add('no public repositories found.','dm');return}
+    await P('<span class="dm">'+j.length+' public repositories, most recently updated first</span>');
+    for(const x of j){
+      const meta=[x.language,x.stargazers_count?x.stargazers_count+' stars':''].filter(Boolean).join(', ');
+      add('<div class="pj"><a target="_blank" rel="noopener" href="'+esc(x.html_url)+'">'+esc(x.name)+'</a><span class="dm">'+esc(x.description||'no description')+(meta?' ['+esc(meta)+']':'')+'</span></div>');
+      await sleep(80);
+    }
+  }catch(e){
+    add('could not reach GitHub right now. Open <a href="https://github.com/itspabel" target="_blank" rel="noopener">github.com/itspabel</a> directly.','am');
+  }
+},
+async hack(){
+  await P('<span class="cy">[*]</span> starting exploit kit v1.3.37 ...');
+  await P('<span class="cy">[*]</span> target: <span class="am">the-mainframe.local</span> <span class="dm">(imaginary)</span>');
+  await bar('bypassing firewall');
+  await bar('cracking encryption',60);
+  await hexdump(7);
+  await bar('injecting payload');
+  await sleep(300);
+  await P('<span class="ok">[+] ACCESS GRANTED</span>','',350);
+  await P('<span class="ps">root@mainframe</span>:<span class="pa">/</span># cat secret.txt','',500);
+  await P('Pabel is building a portfolio. That is the whole secret.');
+  await P('<span class="dm">100% simulation. No real system was touched.</span>');
+},
+async nmap(){
+  await P('Starting Nmap simulation against pabel.dev ...','dm',500);
+  await P('<span class="dm">PORT       STATE    SERVICE</span>');
+  await P('22/tcp     <span class="wt">closed</span>   ssh     <span class="dm"># nice try</span>',   '',380);
+  await P('80/tcp     <span class="ok">open</span>     http',   '',380);
+  await P('443/tcp    <span class="ok">open</span>     https',  '',380);
+  await P('1337/tcp   <span class="ok">open</span>     elite   <span class="dm"># portfolio loading</span>','',380);
+  await P('Nmap done: 1 host up. <span class="dm">(simulated, nothing was scanned)</span>');
+},
+async ping(){
+  await P('PING pabel.dev: 56 data bytes');
+  let t=[];
+  for(let i=0;i<4;i++){const ms=rnd(11,38);t.push(ms);await P('64 bytes from pabel.dev: icmp_seq='+i+' ttl=64 time=<span class="ok">'+ms+'.'+rnd(1,9)+' ms</span>','',600)}
+  await P('4 packets transmitted, 4 received, <span class="ok">0% packet loss</span> <span class="dm">(simulated)</span>');
+},
+async neofetch(){
+  add(String.raw` ____
+|  _ \
+| |_) |
+|  __/
+|_|`,'','pre');
+  const up=Math.max(1,Math.floor((Date.now()-T0)/1000));
+  [['user','pabel@pabel.dev'],['os','PabelOS 1.0 (Bangladesh edition)'],['shell','bash 5.2'],['roles','web dev, programmer, photographer'],['apps','4 shipped, all offline-first'],['uptime',up+' seconds (this page)'],['portfolio','building'],['coffee','critically low']].forEach(([a,b])=>add('<span class="ok">'+a.padEnd(10)+'</span>'+b));
+  await sleep(40);
+},
+async matrix(){await matrix()},
+async git(a){
+  if(a[0]!=='log'){add('git: this is a demo repo. Try git log.','dm');return}
+  await P('<span class="am">commit a1b2c3d</span> <span class="cy">(HEAD -> main)</span>');await P('    feat: landing page (this one)','',250);
+  await P('<span class="am">commit 7f3e9a1</span>');await P('    fix: it worked on my machine','',250);
+  await P('<span class="am">commit 3c0ffee</span>');await P('    chore: buy pabel.dev','',250);
+  await P('<span class="am">commit badf00d</span>');await P('    refactor: rename final_final_v2 to final_final_v3','',250);
+},
+async npm(a){
+  if(!['install','i'].includes(a[0])){add('npm: try npm install','dm');return}
+  await P('npm install portfolio','dm',400);
+  for(const l of ['coffee@infinity','patience@3.0.1','animations@2.4.0','dark-mode@1.0.0','semicolons@0.0.0']){await P('<span class="ok">+</span> '+l,'',300)}
+  await bar('linking packages');
+  await P('added 1337 packages in 4s');
+  await P('found <span class="ok">0 vulnerabilities</span> <span class="dm">(and 404 bugs)</span>');
+},
+async deploy(){
+  await P('<span class="dm">$</span> git push origin main','',400);
+  await bar('building');
+  await bar('running tests',55);
+  await P('<span class="ok">42 passed</span>, 0 failed, <span class="wt">1 skipped</span> <span class="dm">(portfolio.test.js: not ready yet)</span>');
+  await bar('deploying');
+  await P('<span class="ok">[ OK ]</span> deployed to <span class="cy">pabel.dev</span>');
+  await P('<span class="dm">Full portfolio release: in a few days.</span>');
+},
+async coffee(){
+  add(String.raw`    ( (
+     ) )
+  ........
+  |      |]
+  \      /
+   '----'`,'wt','pre');
+  await P('Brewing... <span class="ok">done</span>. Productivity +10.');
+},
+async cowsay(a){
+  const t=(a.join(' ')||'moo').slice(0,36),b='-'.repeat(t.length+2);
+  const e=t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');add(' _'+b+'\n< '+e+' >\n '+b+'\n'+COW,'ok','pre');
+},
+async fortune(){await P(FORTUNES[rnd(0,FORTUNES.length-1)],'cy')},
+async pwd(){add('/home/pabel')},
+async uname(){add('PabelOS pabel.dev 1.0 x86_64 Bangladesh')},
+async vim(){add('You are now trapped in vim. Try :q! to escape.','am')},
+async ssh(){add('root@pabel.dev: Permission denied (publickey). Nice try.','am')},
+async cat(a){
+  const f=a[0]||'';
+  if(f==='flag.txt'){await P('<span class="ok">FLAG{y0u_f0und_th3_3ast3r_egg}</span>');await P('<span class="dm">Congratulations, you read the source, or got lucky.</span>');return}
+  const d=add('');d.textContent='cat: '+(f||'missing file')+': No such file or directory. Maybe try flag.txt?';d.classList.add('am');
+},
+async sudo(a){
+  if(a.join(' ').includes('rm')){
+    await P('<span class="wt">Deleting everything ...</span>','',500);
+    await bar('removing /',70);
+    await P('<span class="ok">Just kidding. Nothing was deleted.</span> Please do not run this on a real machine.');
+    return}
+  add('pabel is not in the sudoers file. This incident will be reported.','am');
+},
+async whoami(){
+  add(BANNER,'','pre');await sleep(120);
+  await P('<span class="dm">name      </span> Tasfiqul Alam Pabel');
+  await P('<span class="dm">alias     </span> Pabel');
+  await P('<span class="dm">roles     </span> web developer, programmer, photographer, travel enthusiast');
+  await P('<span class="dm">based in  </span> Bangladesh');
+  await P('<span class="dm">github    </span> <a href="https://github.com/itspabel" target="_blank" rel="noopener">github.com/itspabel</a>');
+},
+async status(){
+  await P('<span class="ok">[ OK ]</span> dns: pabel.dev resolved');
+  await P('<span class="ok">[ OK ]</span> domain: pabel.dev is live');
+  await P('<span class="wt">[ .. ]</span> portfolio.service: building');
+  liveBar();await sleep(100);
+  await P('<span class="dm">The full portfolio is coming in a few days.</span>');
+},
+async skills(){
+  const rows=[['code','web development','websites and web apps'],['phone','android apps','offline-first apps people can use anywhere'],['cam','photography','albums from places I visit'],['compass','travel','stories from across Bangladesh']];
+  for(const [i,a,b] of rows){add(`<div class="sk">${IC[i]}<span><span class="ok">${a}</span><br><span class="dm">${b}</span></span></div>`);await sleep(120)}
+},
+async projects(){
+  await P('<span class="dm">total 4</span>');
+  await P('<div class="pj"><a href="https://pockeva.asf.run" target="_blank" rel="noopener">Pockeva</a><span class="dm">offline-first personal finance app for Android</span></div>');
+  await P('<div class="pj"><a href="https://sirerkhata.asf.run" target="_blank" rel="noopener">SirErKhata</a><span class="dm">offline Android app for tuition and student management</span></div>');
+  await P('<div class="pj"><span class="ok">Relay</span><span class="dm">offline device-to-device communication app</span></div>');
+  await P('<div class="pj"><a href="https://ict-aide.asf.run/" target="_blank" rel="noopener">ICT Assistant</a><span class="dm">Android study app for HSC students in Bangladesh</span></div>');
+},
+async github(){
+  await P('opening <a href="https://github.com/itspabel" target="_blank" rel="noopener">github.com/itspabel</a> ...');
+  if(!fast)await sleep(500);
+  window.open('https://github.com/itspabel','_blank','noopener');
+},
+async contact(){
+  await P('The contact form arrives with the full portfolio.');
+  await P('Until then, reach me through <a href="https://github.com/itspabel" target="_blank" rel="noopener">GitHub</a>.');
+},
+clear(){[...term.querySelectorAll('.ln')].forEach(n=>{if(n!==prompt)n.remove()})}
+};
+
+async function run(raw){
+  const c=raw.trim();
+  if(!c)return;
+  if(mode){await mode(c);return}
+  const [name,...rest]=c.split(/\s+/);
+  const k=name.toLowerCase();
+  if(k==='clear'){C.clear();return}
+  if(Object.hasOwn(C,k)&&k!=='clear'){await C[k](rest);return}
+  if(k==='ls'){await C.projects();return}
+  if(k==='date'){add(new Date().toString());return}
+  if(k==='echo'){const d=add('');d.textContent=rest.join(' ');return}
+  if(k==='hackerman'){await C.hack();return}
+  if(k==='exit'){add('There is nowhere to go. The portfolio is almost ready.','dm');return}
+  const d=add('');d.textContent=`bash: ${name}: command not found. Type help to see what works.`;d.classList.add('am');
+  const bm=ALL.map(n=>[lev(k,n),n]).sort((x,y)=>x[0]-y[0])[0];
+  if(bm&&bm[0]<=2){const m=add('Did you mean <span class="ok cmdlink"></span>?');const l=m.querySelector('.cmdlink');l.textContent=bm[1];l.dataset.cmd=bm[1]}
+}
+
+async function exec(c,typed){
+  busy=true;prompt.classList.add('hide');
+  if(typed){await typeCmd(c)}
+  else{const d=add('<span class="ps">pabel@pabel.dev</span>:<span class="pa">~</span>$ <span class="t"></span>');d.querySelector('.t').textContent=c}
+  await run(c);
+  busy=false;prompt.classList.remove('hide');
+  if(!/Mobi|Android|iPhone/i.test(navigator.userAgent)||typed===false)input.focus({preventScroll:true});
+  term.scrollTop=term.scrollHeight;
+}
+
+const ALL=[...new Set([...Object.keys(C),'ls','date','echo','exit','hackerman'])].sort((a,b)=>a.length-b.length||a.localeCompare(b));
+const ghost=document.getElementById('gh');
+function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i,...Array(b.length).fill(0)]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
+function sug(v){if(!v||mode)return '';const l=v.toLowerCase();if(!/\s/.test(v)){const m=ALL.filter(n=>n.startsWith(l)&&n!==l);if(m.length)return m[0].slice(v.length)}else{for(let i=hist.length-1;i>=0;i--)if(hist[i].toLowerCase().startsWith(l)&&hist[i].length>v.length)return hist[i].slice(v.length)}return ''}
+function gh(){const v=input.value;ghost.innerHTML='<i>'+esc(v)+'</i>'+esc(sug(v))}
+input.addEventListener('input',gh);input.addEventListener('keyup',gh);
+term.addEventListener('click',e=>{const t=e.target.closest('.cmdlink');if(t&&!busy){hist.push(t.dataset.cmd);hi=hist.length;exec(t.dataset.cmd,false)}});
+const clk=document.getElementById('clk');
+function tick(){try{clk.textContent='Dhaka '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dhaka',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}catch(e){}}
+tick();setInterval(tick,15000);
+input.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&!busy){const v=input.value;input.value='';if(v.trim()){hist.push(v);hi=hist.length}exec(v,false)}
+  else if(e.key==='ArrowUp'){if(hi>0){hi--;input.value=hist[hi];e.preventDefault()}}
+  else if(e.key==='ArrowDown'){if(hi<hist.length-1){hi++;input.value=hist[hi]}else{hi=hist.length;input.value=''}e.preventDefault()}
+  else if(e.key==='Tab'||(e.key==='ArrowRight'&&input.selectionStart===input.value.length)){const sg=sug(input.value);if(sg){e.preventDefault();input.value+=sg;gh()}else if(e.key==='Tab')e.preventDefault()}
+  else if(e.ctrlKey&&e.key==='c'&&input.selectionStart===input.selectionEnd){e.preventDefault();const d=add('<span class="ps">pabel@pabel.dev</span>:<span class="pa">~</span>$ ');d.appendChild(document.createTextNode(input.value+'^C'));input.value='';if(mode){mode=null;add('game aborted','dm')}gh()}
+  else if(e.ctrlKey&&e.key==='u'){e.preventDefault();input.value='';gh()}
+  else if(e.key==='l'&&e.ctrlKey){e.preventDefault();C.clear()}
+});
+
+['help','whoami','status','skills','projects','repos','hack','crack','theme','matrix','neofetch','clear'].forEach(n=>{
+  const b=document.createElement('button');b.type='button';b.textContent=n;
+  b.addEventListener('click',e=>{e.stopPropagation();if(!busy){hist.push(n);hi=hist.length;exec(n,false)}});
+  chips.appendChild(b);
+});
+
+(async()=>{
+  const sk=()=>{skip=true};['keydown','pointerdown'].forEach(e=>addEventListener(e,sk));
+  await P('<span class="dm">press any key or tap to skip the intro</span>','',200);
+  const boot=[['ok','OK','initialising pabel.dev'],['ok','OK','loading profile: Pabel'],['ok','OK','mounting projects: Pockeva, SirErKhata, Relay, ICT Assistant'],['wt','..','portfolio.service: still building']];
+  for(const [c,t,m] of boot){await P(`<span class="${c}">[ ${t} ]</span> ${m}`,'',260)}
+  await sleep(300);add('');
+  await typeCmd('whoami');await C.whoami();add('');
+  await typeCmd('status');await C.status();add('');
+  await typeCmd('projects');await C.projects();add('');
+  await P('Type <span class="ok">help</span> to see every command, or tap one below.','dm');
+  skip=false;['keydown','pointerdown'].forEach(e=>removeEventListener(e,sk));
+  busy=false;prompt.classList.remove('hide');
+  if(!/Mobi|Android|iPhone/i.test(navigator.userAgent))input.focus({preventScroll:true});
+  term.scrollTop=term.scrollHeight;
+})();
+})();
+</script>
+</body>
+</html>
