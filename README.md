@@ -1,4 +1,3 @@
-```markdown
 # 🌟 Modern Portfolio Website
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
@@ -274,7 +273,7 @@ This means:
 ## 👥 Authors & Contributors
 
 ### **Current Maintainer**
-👤 [Tasfiqul Alam Pabel](https://github.com/tasfiqulalampabel)
+👤 [Tasfiqul Alam Pabel](https://github.com/itspabel)
 
 ### **Special Thanks To**
 - [Google Fonts](https://fonts.google.com/) for Poppins font
@@ -282,7 +281,7 @@ This means:
 - The open-source community for inspiration
 
 ### **Contributors**
-[![Contributors](https://contrib.rocks/image?repo=yourusername/portfolio)](https://github.com/yourusername/portfolio/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=itspabel/portfolio)](https://github.com/itspabel/portfolio/graphs/contributors)
 
 ---
 
@@ -292,7 +291,7 @@ This means:
 
 Found a bug or have a feature request? Please:
 
-1. Check if the issue already exists in the [Issue Tracker](https://github.com/yourusername/portfolio/issues)
+1. Check if the issue already exists in the [Issue Tracker](https://github.com/itspabel/portfolio/issues)
 2. If not, open a new issue with:
    - Clear description of the problem
    - Steps to reproduce (if applicable)
@@ -302,7 +301,7 @@ Found a bug or have a feature request? Please:
 ### **Getting Help**
 
 - **For general questions:** Open an issue with the "question" label
-- **For support:** Join our [Discussions](https://github.com/yourusername/portfolio/discussions)
+- **For support:** Join our [Discussions](https://github.com/itspabel/portfolio/discussions)
 - **For urgent issues:** Contact Tasfiqul Alam Pabel directly via email (available in contact section)
 
 ### **FAQ**
@@ -359,8 +358,8 @@ Give a ⭐ star to this repository to show your support!
 
 Want to collaborate or just say hello? Reach out via:
 
-📧 Email: [tasfiqulalampabel@example.com](mailto:tasfiqulalampabel@example.com)
-🌐 Website: [yourwebsite.com](https://yourwebsite.com)
+📧 Email: [hello@pabel.dev](mailto:tasfiqulalampabel@example.com)
+🌐 Website: [pabel.dev](https://pabel.dev)
 🐦 Twitter: [@tasfiqulalampabel](https://twitter.com/tasfiqulalampabel)
 📷 LinkedIn: [linkedin.com/in/tasfiqulalampabel](https://linkedin.com/in/tasfiqulalampabel)
 
@@ -478,7 +477,7 @@ Take this template, make it your own, and watch your online presence transform!
 
 ## 📢 Join the Community
 
-Want to share your portfolio or get feedback? Join our [Portfolio Showcase Group](https://github.com/yourusername/portfolio/discussions) on GitHub Discussions!
+Want to share your portfolio or get feedback? Join our [Portfolio Showcase Group](https://github.com/itspabel/portfolio/discussions) on GitHub Discussions!
 
 ---
 
@@ -486,7 +485,7 @@ Want to share your portfolio or get feedback? Join our [Portfolio Showcase Group
 
 We hope you enjoy using this portfolio template. If you create something amazing with it, we'd love to see it! Share your portfolio with us and help inspire others.
 
-👉 [View My Portfolio](https://yourwebsite.com) (replace with your actual URL)
+👉 [View My Portfolio](https://pabel.dev)
 ```
 
 This README.md is designed to:
