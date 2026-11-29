@@ -1,0 +1,62 @@
+# pabel.dev — Tasfiqul Alam Pabel (Pabel)
+
+> Portfolio and personal biography of Tasfiqul Alam Pabel (known as Pabel and locally as the "Mobile Doctor") from Hatia, Noakhali, Bangladesh. He builds web apps and offline-first Android applications, explores ethical hacking and cybersecurity, photographs mountains, the moon, and the sky, and listens deeply to Bangla bands.
+
+## Identity & Contact
+- Full Name: Tasfiqul Alam Pabel
+- Public Handle / Nickname: Pabel · "Mobile Doctor" (@itspabel)
+- Location: Hatia (Hatiya), Noakhali, Bangladesh
+- Education: Completed HSC in 2026
+- Relationship Status: Single (সভাপতি, চিরকুমার ভাতৃ সংঘ)
+- Domain: https://pabel.dev
+- Biography Route: https://pabel.dev/about
+- Projects Directory: https://pabel.dev/projects
+- Project Pages: https://pabel.dev/projects/pockeva, https://pabel.dev/projects/sirerkhata, https://pabel.dev/projects/relay, https://pabel.dev/projects/ict-assistant
+- Email: hello@pabel.dev
+- Facebook: https://www.facebook.com/tasfiqulalampabel
+- Instagram: https://www.instagram.com/tasfiqul_alam_pabel/
+- Threads: https://www.threads.net/@tasfiqul_alam_pabel
+- Pinterest: https://www.pinterest.com/tasfiqulalampabel/
+- GitHub: https://github.com/itspabel
+- X (Twitter): https://x.com/tasfiqul_alam
+
+## Origin Story Highlights
+- Grew up in a village joint family in Hatia, Noakhali—breaking early mobile phones at age 3–4, wiring fan motors and circuits at age 7–8, and spending childhood inside his uncle's photo studio with laptops and cameras (Nikon D5200).
+- Built his first website in Class 7 during the 2020 Corona lockdown using a phone borrowed from an older neighbour, Abdur Rahman—starting with WordPress on free hosting, then Blogger, and moving into PHP, MySQL, HTML, CSS, JavaScript, and Kotlin/Java.
+- Early adopter of Midjourney via Discord and ChatGPT via OpenAI Playground.
+- Helps people in his neighbourhood recover lost passwords and compromised Facebook/email accounts, earning the nickname "Mobile Doctor".
+
+## Verified Software Projects
+
+### 1. Pockeva (Android · Personal Finance)
+- Tagline: Your money, in balance.
+- Platform: Android · Offline-First (Kotlin & Java)
+- Repository: https://github.com/itspabel/Pockeva
+- Live URL: https://pockeva.asf.run
+- Origin & Summary: Built as Pabel's first Android app because he is forgetful—evolving from an HTML/CSS/JS build wrapped with Hopweb as "Xpense" into a compact, zero-tracking native app with multi-wallet accounts, borrowed/lent logs, and shopping reminders.
+
+### 2. SirErKhata (Android · Tuition & Education)
+- Tagline: A simpler way to manage your teaching life.
+- Platform: Android · 100% Offline
+- Repository: https://github.com/itspabel/SirErKhata
+- Live URL: https://sirerkhata.asf.run
+- Origin & Summary: Built over ~5 years from a real request by his English teacher, Tushar sir, during Corona—uniting batch organization, daily attendance, editable tuition fee entries, schedules, and teaching accounts in one offline Android app (`com.pabel.smarttutor`).
+
+### 3. Relay (Android · Offline Networking)
+- Tagline: Private, server-free device-to-device sharing & communication.
+- Platform: Android 7.0–16 (API 24–36)
+- Repository: https://github.com/itspabel/Relay
+- Live URL: http://relay.asf.run
+- Origin & Summary: Born suddenly from a random offline-first thought—connecting nearby Android devices over Bluetooth Classic, BLE, Wi-Fi Direct, same-Wi-Fi mDNS, and ephemeral single-use QR pairing backed by Android Keystore fingerprints.
+
+### 4. ICT Assistant (Android · Education)
+- Tagline: এইচএসসি আইসিটি সম্পূর্ণ অফলাইন সহায়িকা
+- Platform: Android 7.0+ (API 24–36)
+- Repository: https://github.com/itspabel/ICT-Assistant
+- Live URL: https://ict-aide.asf.run
+- Origin & Summary: Created because most Bangladeshi colleges lack practical ICT labs—bringing Chapters 1–6 in Bangla and English alongside an offline C compiler IDE, HTML/CSS/JS playground, digital logic gate simulator, and SQL practice lab onto students' phones.
+
+## Photography, Travel & Music
+- Photography: Learned on a childhood compact camera and his uncle's Nikon D5200; shoots today on his phone, favouring mountains, moons, and open skies.
+- Travel: Maternal grandparents live in Lama, Bandarban, where he cycled daily across the hills taking photos with his cousin. Also visited Gazipur, Dhaka, Cumilla, Lakshmipur, Feni, Chattogram, Cox's Bazar, and Noakhali.
+- Music: Minar Rahman, Highway, Ashes, Odd Signature, Aftermath, Shironamhin, Arnob, and Avash.
