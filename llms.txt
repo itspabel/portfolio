@@ -14,7 +14,7 @@ Pabel completed HSC in 2026. He built his first website in Class 7 during the 20
 - [Pockeva](https://pabel.dev/projects/pockeva): Offline-first Android personal finance app with multi-wallet accounts, borrowed/lent logs and shopping reminders. Tagline: "Your money, in balance."
 - [SirErKhata](https://pabel.dev/projects/sirerkhata): 100% offline Android app for tuition management: batches, attendance, fees, schedules and teaching accounts
 - [Relay](https://pabel.dev/projects/relay): Private, server-free device-to-device sharing and communication over Bluetooth, BLE, Wi-Fi Direct, mDNS and QR pairing (Android 7.0–16)
-- [ICT Assistant](https://pabel.dev/projects/ict-assistant): Offline HSC ICT study companion in Bangla and English with C compiler IDE, web playground, logic gate simulator and SQL lab
+- [ICT Assistant](https://pabel.dev/projects/ict-assistant): Offline HSC ICT study companion in Bangla and English with Python IDE, web playground, logic gate simulator and SQL lab
 
 ## Source Code & Live Apps
 
