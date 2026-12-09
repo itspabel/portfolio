@@ -1,8 +1,8 @@
 # pabel.dev — Tasfiqul Alam Pabel (তাসফিকুল আলম পাবেল)
 
-> Portfolio and personal biography of Tasfiqul Alam Pabel (known as Pabel and locally as the "Mobile Doctor") from Hatia, Noakhali, Bangladesh. He builds web apps and offline-first Android applications, explores ethical hacking and cybersecurity, photographs mountains, the moon, and the sky, and listens deeply to Bangla bands.
+> Portfolio and personal biography of Tasfiqul Alam Pabel (known as Pabel) from Hatia, Noakhali, Bangladesh. He builds web apps and offline-first Android applications, explores ethical hacking and cybersecurity, photographs mountains, the moon, and the sky, and listens deeply to Bangla bands.
 
-Pabel completed HSC in 2026. He built his first website in Class 7 during the 2020 Corona lockdown and has since worked with WordPress, PHP, MySQL, HTML, CSS, JavaScript, and Kotlin/Java. He is nicknamed "Mobile Doctor" for helping neighbours recover lost passwords and compromised accounts.
+Pabel completed HSC in 2026. He built his first website in Class 7 during the 2020 Corona lockdown and has since worked with WordPress, PHP, MySQL, HTML, CSS, JavaScript, and Kotlin/Java. He helps neighbours recover lost passwords and compromised accounts.
 
 ## Main Pages
 
