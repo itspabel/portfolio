@@ -24,7 +24,7 @@ Pabel completed HSC in 2026. He built his first website in Class 7 during the 20
 - [ICT Assistant on GitHub](https://github.com/itspabel/ICT-Assistant): Source repository
 - [Pockeva live](https://pockeva.asf.run): Landing page
 - [SirErKhata live](https://sirerkhata.asf.run): Landing page
-- [Relay live](http://relay.asf.run): Landing page
+- [Relay live](https://relay.asf.run): Landing page
 - [ICT Assistant live](https://ict-aide.asf.run): Landing page
 
 ## Contact
