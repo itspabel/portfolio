@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>চিরকুমার কার্ড — চিরকুমার ভাতৃ সংঘ</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF6EE;--sf:#fff;--ink:#2A0F18;--mu:#7A6068;--bd:#EADFD3;--pr:#9F1239;--pr2:#BE185D;--gd:#E0A93B;--soft:#FFF1F4;--pt:#9F1239;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#150910;--sf:#22111A;--ink:#F8EAEE;--mu:#B89AA5;--bd:#3A2230;--soft:#2E1622;--pt:#F4A6BF}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{height:auto;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:500 15px/1.6 'Inter','Hind Siliguri',sans-serif;-webkit-font-smoothing:antialiased}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}svg{flex:none}
+.hero{margin:14px auto 0;max-width:1120px;width:calc(100% - 24px);border-radius:28px;overflow:hidden;color:#FFF3E3;background:radial-gradient(500px 300px at 8% 0,rgba(224,169,59,.28),transparent 65%),linear-gradient(150deg,#2B0715,#5E1230 60%,#7A1F3D);padding:40px 34px}
+.hi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:center}
+
+h1{font-size:clamp(30px,5vw,52px);line-height:1.18;font-weight:700;margin:14px 0 12px}
+.hero p{color:rgba(255,243,227,.86);max-width:28em;font-size:17px;line-height:1.7;margin:0}
+.go{display:inline-flex;align-items:center;gap:9px;margin-top:20px;height:48px;padding:0 24px;border:0;border-radius:14px;background:linear-gradient(135deg,#F6C75E,#E0A93B);color:#3B0A1E;font:700 16px 'Inter','Hind Siliguri';cursor:pointer}
+.stg{max-width:520px;margin:0 auto;width:100%}.bx{position:relative;width:100%;aspect-ratio:520/346}
+.in{position:absolute;left:0;top:0;width:520px;height:346px;transform-origin:0 0}
+.hc{position:absolute;left:78px;top:40px;width:372px;height:262px;border-radius:20px;padding:14px 16px;color:#fff;background:linear-gradient(145deg,#4A0D26,#9F1239 90%);box-shadow:inset 0 0 0 1.5px rgba(246,199,94,.6),0 30px 40px -24px #000;overflow:hidden;opacity:0;transform:translateY(18px) scale(.94);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.hc::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#E0A93B,#FDE68A,#E0A93B)}
+.tp{display:flex;align-items:center;gap:8px}.tp b{font-size:19px}.tp em{margin-left:auto;font:600 9px Inter,sans-serif;font-style:normal;padding:4px 8px;border-radius:8px;background:rgba(255,255,255,.14)}
+.bd{display:flex;gap:12px;margin-top:11px}.ph{width:66px;height:80px;border-radius:10px;background:linear-gradient(160deg,#FBD5E0,#E8A0B6);border:2px solid #F6C75E;position:relative;overflow:hidden;opacity:0;transform:scale(.8);transition:opacity .5s cubic-bezier(.3,1.5,.5,1),transform .5s cubic-bezier(.3,1.5,.5,1)}
+.ph i{position:absolute;left:50%;background:#8A2346;border-radius:50%;transform:translateX(-50%)}.ph .a{top:14px;width:26px;height:26px}.ph .b{top:44px;width:50px;height:44px}
+.inf small{display:block;font-size:9px;color:#F6C0D0}.nm{font:700 21px/1.2 'Inter','Hind Siliguri';min-height:26px}
+.ct{display:inline-block;margin-top:5px;padding:3px 10px;border-radius:99px;background:linear-gradient(135deg,#E0A93B,#B45309);font:700 11px 'Inter','Hind Siliguri';opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+.rw{margin-top:10px}.rw small{display:block;font-size:10px;color:#F6C75E;font-weight:700;margin-bottom:3px}
+.r{display:flex;align-items:center;gap:8px;padding:4px 0;border-top:1px solid rgba(255,255,255,.14);font-size:11.5px;opacity:0;transform:translateX(-14px);transition:opacity .5s,transform .5s}
+.r i{width:14px;height:14px;border-radius:50%;background:#34D399;display:grid;place-items:center}.r b{flex:1}.r em{font-style:normal;color:#F6C0D0;font-size:10.5px}
+.sl{position:absolute;left:200px;top:140px;width:74px;height:74px;color:#FDE68A;opacity:0;transform:scale(2.2) rotate(-24deg);transition:opacity .45s cubic-bezier(.3,1.6,.5,1),transform .45s cubic-bezier(.3,1.6,.5,1)}
+.sh{position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.3),transparent);transform:translateX(-150%) skewX(-18deg)}
+.dp{position:absolute;left:0;top:132px;width:178px;padding:8px;border-radius:14px;background:var(--sf);color:var(--ink);box-shadow:0 20px 34px -12px #000;opacity:0;transform:translate(-10px,10px) scale(.94);transition:opacity .4s cubic-bezier(.3,1.4,.5,1),transform .4s cubic-bezier(.3,1.4,.5,1)}
+.dp .q{display:flex;align-items:center;gap:6px;padding:7px 9px;border-radius:9px;background:var(--soft);font:600 12px 'Inter','Hind Siliguri';min-height:30px}
+.dp .o{padding:5px 9px;margin-top:3px;border-radius:9px;font:700 11.5px 'Inter','Hind Siliguri';opacity:.55}.dp .o.on{opacity:1;color:#9F1239;background:#FFE4EC;box-shadow:inset 0 0 0 1.5px #BE185D}
+.dl{position:absolute;right:30px;bottom:0;min-width:190px;height:40px;border-radius:12px;background:#1C0610;color:#fff;overflow:hidden;opacity:0;transform:translateY(12px);transition:opacity .45s,transform .45s}
+.dl span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:7px;font:700 13px 'Inter','Hind Siliguri';z-index:1}.dl .t2{opacity:0;color:#6EE7B7}
+.dl i{position:absolute;inset:0;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#BE185D,#F43F5E)}
+.sc{position:absolute;right:30px;top:4px;display:flex;gap:6px}.sc span{padding:6px 11px;border-radius:99px;font:700 11px Inter;color:#fff;opacity:0;transform:translateY(10px) scale(.8);transition:opacity .5s cubic-bezier(.3,1.6,.5,1),transform .5s cubic-bezier(.3,1.6,.5,1)}
+.in.c1 .hc{opacity:1;transform:none}.in.c2 .ph,.in.c2 .ct{opacity:1;transform:none}.in.c3 .dp{opacity:1;transform:none}
+.in.c4 .r1,.in.c5 .r2,.in.c6 .r3{opacity:1;transform:none}.in.c7 .dp{opacity:0}.in.c7 .sl{opacity:.95;transform:none}
+.in.c8 .hc{transform:perspective(900px) rotateY(-9deg) rotateX(3deg)}.in.c8 .sh{animation:sw 1.3s ease-out}@keyframes sw{to{transform:translateX(325%) skewX(-18deg)}}
+.in.c9 .dl{opacity:1;transform:none}.in.c9 .dl i{animation:fl 1.7s forwards}@keyframes fl{to{transform:scaleX(1)}}
+.in.c10 .t1{opacity:0}.in.c10 .t2{opacity:1}.in.c11 .sc span{opacity:1;transform:none}.in.out .hc,.in.out .dl,.in.out .sc span{opacity:0!important;transition:opacity .5s!important}
+.cr{display:inline-block;width:2px;height:.95em;margin-left:2px;vertical-align:-.12em;background:currentColor;animation:cb .8s steps(1) infinite}@keyframes cb{50%{opacity:0}}
+.st{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.st li{padding-top:10px;position:relative;font:600 13.5px 'Inter','Hind Siliguri';color:rgba(255,243,227,.74)}
+.st li i{position:absolute;inset:0 0 auto;height:3px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden}.st li i::after{content:"";position:absolute;inset:0;background:#F6C75E;transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.st li.on,.st li.dn{color:#FFF3E3}.st li.on i::after,.st li.dn i::after{transform:none}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:24px;align-items:start;padding:24px 0 10px}
+.pn{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:20px;margin-bottom:14px}
+.hd{display:flex;align-items:center;gap:11px;margin-bottom:12px}.hd .n{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--pr),var(--pr2));color:#fff;display:grid;place-items:center;font-weight:700;text-decoration:none}.hd h2{font-size:18px}
+label.l{display:block;font-size:12.5px;font-weight:700;color:var(--mu);margin:12px 0 6px}
+.inp{width:100%;padding:12px 14px;border:1px solid var(--bd);border-radius:12px;font:inherit;font-size:16px;background:var(--sf);color:var(--ink);outline:0}.inp:focus,.dd.o .inp{border-color:var(--pr);box-shadow:0 0 0 3px rgba(159,18,57,.14)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--ink);font:700 14.5px 'Inter','Hind Siliguri';cursor:pointer}
+.btn.p{background:linear-gradient(135deg,var(--pr),var(--pr2));border:0;color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed}
+.pr{display:flex;gap:14px;align-items:center}.pv{width:72px;height:84px;border-radius:14px;background:var(--soft);border:1.5px dashed var(--pr2);display:grid;place-items:center;color:var(--pr2);overflow:hidden}.pv canvas{width:100%;height:100%}
+.dd{position:relative}.dd-b{display:flex;align-items:center;justify-content:space-between;cursor:pointer;text-align:left}.dd.o svg{transform:rotate(180deg)}
+.dd-m{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);max-height:220px;overflow:auto;background:var(--sf);border:1px solid var(--bd);border-radius:12px;box-shadow:0 18px 36px -14px rgba(0,0,0,.4);z-index:30;padding:4px}.dd.o .dd-m{display:block}
+.dd-m button{display:block;width:100%;border:0;background:0;border-radius:8px;padding:8px 10px;text-align:left;font:600 14.5px 'Inter','Hind Siliguri';color:var(--ink);cursor:pointer}.dd-m button:hover,.dd-m .on{background:var(--soft);color:var(--pt)}
+.rg{display:flex;align-items:center;gap:12px}.rg input{flex:1;height:28px;-webkit-appearance:none;appearance:none;background:none}
+.rg input::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--pr) var(--p,0%),var(--bd) var(--p,0%))}.rg input::-moz-range-track{height:8px;border-radius:8px;background:var(--bd)}.rg input::-moz-range-progress{height:8px;border-radius:8px;background:var(--pr)}
+.rg input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-8px;border-radius:50%;background:#fff;border:4px solid var(--pr);box-shadow:0 2px 6px rgba(0,0,0,.3)}.rg input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--pr)}
+.rg b{min-width:52px;text-align:center;padding:4px 8px;border-radius:10px;background:var(--soft);color:var(--pt);font-weight:700}
+.chs{display:flex;flex-wrap:wrap;gap:8px}.ch{padding:8px 13px;border-radius:99px;border:1px solid var(--bd);background:var(--sf);color:var(--mu);font:600 13.5px 'Inter','Hind Siliguri';cursor:pointer}.ch.on{background:var(--soft);border-color:var(--pr2);color:var(--pt)}
+.ths{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}.th{border:2px solid transparent;box-shadow:0 0 0 1px var(--bd);border-radius:14px;padding:6px;background:var(--sf);color:var(--mu);font:700 13px 'Inter','Hind Siliguri';cursor:pointer}.th i{display:block;height:44px;border-radius:9px;margin-bottom:5px}.th.on{border-color:var(--pr);color:var(--pt);box-shadow:none}
+.al{display:none;align-items:flex-start;gap:10px;margin-top:12px;padding:11px 13px;border-radius:12px;background:#FFF6DD;border:1px solid #F0D58A;color:#7A5200;font-size:13.5px}.al.s{display:flex}
+.pvw{position:sticky;top:12px}.pc{background:var(--sf);border:1px solid var(--bd);border-radius:22px;padding:14px}
+.pc canvas{width:100%;height:auto;display:block;border-radius:14px;background:#3B0A1E}.pc .ac{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.ac .wd{grid-column:1/-1;padding:14px;font-size:15.5px}
+.nt{font-size:12px;color:var(--mu);text-align:center;margin-top:10px}
+.tst{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#1C0610;color:#fff;padding:11px 18px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50}.tst.s{opacity:1;transform:translate(-50%,0)}
+.ft{text-align:center;padding:26px 18px calc(34px + env(safe-area-inset-bottom,0px));color:var(--mu);font-size:13.5px}.ft b{color:var(--pt);font-weight:700}.ft div{margin-bottom:4px}
+@media(max-width:960px){.hi,.app{grid-template-columns:minmax(0,1fr)}.app>*,.pvw>*{min-width:0}.pvw{position:static;order:-1;max-width:500px;margin:0 auto;width:100%}.hero{padding:28px 18px}}
+@media(prefers-reduced-motion:reduce){.cr,.in .sh,.in .dl i{animation:none}}
+
+.pb{display:flex;flex-wrap:wrap;gap:8px}.btn.fb{background:#1877F2;border:0;color:#fff}.btn.wa{background:#16A34A;border:0;color:#fff}.btn.dn{color:#DC2626}
+.rg input[type=range]{min-width:0}
+.stp{display:flex;align-items:stretch;width:100%;border:1px solid var(--bd);border-radius:12px;overflow:hidden;background:var(--sf)}
+.stp button{width:56px;height:48px;flex:none;border:0;background:var(--soft);color:var(--pt);display:grid;place-items:center;cursor:pointer}
+.stp input{flex:1;min-width:0;width:auto;height:48px;border:0;text-align:center;font:700 18px 'Inter','Hind Siliguri';background:var(--sf);color:var(--ink);outline:0}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--soft);border-radius:12px;padding:3px;gap:2px}.seg button{border:0;background:0;border-radius:9px;padding:6px 12px;font:700 12.5px 'Inter','Hind Siliguri';color:var(--mu);cursor:pointer}.seg .on{background:var(--sf);color:var(--pt);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.fm{display:flex;justify-content:center;margin-top:12px}
+.ov{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(20,5,12,.72);backdrop-filter:blur(6px)}.ov.s{display:flex}
+.sheet{width:min(560px,100%);max-height:88vh;overflow:auto;background:var(--sf);border-radius:22px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.sheet h3{font-size:18px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.x{width:34px;height:34px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.cs canvas{width:100%;height:auto;display:block;border-radius:16px;background:#0F172A;touch-action:none;cursor:grab}
+.ac2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ag{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.ai{border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--sf);cursor:pointer;padding:0;font:700 12px 'Inter','Hind Siliguri';color:var(--ink)}.ai img{display:block;width:100%;aspect-ratio:290/330}.ai span{display:block;padding:5px}.ai.sel{outline:3px solid var(--pr)}
+.sk{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--mu);margin-top:10px}.sk button{width:24px;height:24px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);cursor:pointer}.sk .on{box-shadow:0 0 0 2px var(--sf),0 0 0 4px var(--pr)}
+.pvi{text-align:center}.pvi img{max-width:100%;max-height:calc(100dvh - 130px);border-radius:14px}
+.ta{width:100%;height:100px;resize:none;border:0;border-radius:12px;padding:12px;background:var(--soft);color:var(--ink);font:500 16px/1.6 'Inter','Hind Siliguri'}
+.sv{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--bd);font-size:12px;color:var(--mu)}.sv button{border:0;background:0;color:#DC2626;font:700 12.5px 'Inter','Hind Siliguri';cursor:pointer}
+.mb{display:none}
+@media(max-width:600px){.mb{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sf);border-top:1px solid var(--bd);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}body{padding-bottom:76px}.ag{grid-template-columns:repeat(3,1fr)}.hm{display:none}.tst{bottom:calc(90px + env(safe-area-inset-bottom,0px))}}
+
+.stp:focus-within{border-color:var(--pr);box-shadow:0 0 0 3px rgba(159,18,57,.14)}
+button:focus-visible,.th:focus-visible,.ch:focus-visible,.ai:focus-visible,.x:focus-visible,.go:focus-visible{outline:2px solid var(--pt);outline-offset:2px}
+@media(prefers-color-scheme:dark){.btn.dn,.sv button{color:#F87171}}
+.hero h1{margin:0 0 16px;line-height:1.14}.hero h1 span{display:block}.hero h1 .l1{font-size:.6em;font-weight:500;color:rgba(255,243,227,.82);margin-bottom:6px}.hero h1 .l2{font-size:1.12em;font-weight:700}
+.hn{display:flex;flex-wrap:wrap;list-style:none;margin:16px 0 0;padding:0;font:500 13.5px 'Inter','Hind Siliguri';color:rgba(255,243,227,.78)}.hn li+li::before{content:"·";margin:0 10px;opacity:.6}
+@media(max-width:960px){.hi{gap:28px}.hi>div:last-child{order:-1}.hero p{font-size:16px}}
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script><link rel="canonical" href="https://pabel.dev/chirokumar-card"></head><body>
+<section class="hero"><div class="hi">
+<div class="stg" id="stg" aria-hidden="true"><div class="bx" id="bx"><div class="in" id="in">
+<div class="hc"><div class="tp"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F6C75E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.500-7 10-7 10z"/><path d="M4 4l16 16"/></svg><b>চিরকুমার কার্ড</b><em>CARD NO. CK-204817</em></div>
+<div class="bd"><div class="ph"><i class="a"></i><i class="b"></i></div><div class="inf"><small>নাম</small><div class="nm"><span id="hn"></span><i class="cr"></i></div><span class="ct">আজীবন চিরকুমার</span></div></div>
+<div class="rw"><small>সংঘের তথ্য</small><div class="r r1"><i><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#064E3B" stroke-width="4"><path d="M5 12l5 5 9-10"/></svg></i><b>সদস্যপদ</b><em>২০২২ সাল</em></div><div class="r r2"><i><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#064E3B" stroke-width="4"><path d="M5 12l5 5 9-10"/></svg></i><b>প্রস্তাব ফিরিয়েছেন</b><em>১২ টি</em></div><div class="r r3"><i><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#064E3B" stroke-width="4"><path d="M5 12l5 5 9-10"/></svg></i><b>মেয়াদ</b><em>আজীবন</em></div></div>
+<div class="sl"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor"><circle cx="50" cy="50" r="46" stroke-width="3"/><circle cx="50" cy="50" r="40" stroke-width="1"/><text x="50" y="47" font-size="14" font-weight="700" fill="currentColor" stroke="none" text-anchor="middle" font-family="Hind Siliguri">চিরকুমার</text><text x="50" y="64" font-size="11" fill="currentColor" stroke="none" text-anchor="middle" font-family="Hind Siliguri">ভাতৃ সংঘ</text></svg></div><i class="sh"></i></div>
+<div class="dp"><div class="q"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span id="hq"></span></div><div class="o o1">আজীবন চিরকুমার</div><div class="o">পাকা চিরকুমার</div><div class="o">স্বাধীন পুরুষ</div></div>
+<div class="dl"><span class="t1">ডাউনলোড হচ্ছে…</span><span class="t2">কার্ড ডাউনলোড হয়েছে</span><i></i></div>
+<div class="sc"><span style="background:#25D366">WhatsApp</span><span style="background:#1877F2;transition-delay:.15s">Facebook</span></div>
+</div></div>
+<ol class="st" id="st"><li><i></i>নাম ও ছবি দিন</li><li><i></i>উপাধি বেছে নিন</li><li><i></i>ডাউনলোড ও শেয়ার</li></ol></div>
+<div><h1><span class="l1">বিয়ের বাজারে নয়,</span><span class="l2">আপনি চিরকুমার কার্ডে</span></h1><p>নাম, ছবি আর উপাধি দিন। ৩০ সেকেন্ডে নিজের চিরকুমার কার্ড নামিয়ে বন্ধুদের জ্বালান।</p><button class="go" id="go">কার্ড বানান <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button><ul class="hn"><li>বিনামূল্যে</li><li>লগইন লাগে না</li><li>ছবি কোথাও যায় না</li></ul></div>
+</div></section>
+
+<main class="w"><div class="app" id="app"><div>
+<div class="pn"><div class="hd"><span class="n">১</span><h2>আপনার পরিচয়</h2></div>
+<label class="l" for="nm">নাম</label><input class="inp" id="nm" maxlength="40" placeholder="যেমন: তাসফিকুল আলম পাবেল" autocomplete="name">
+<label class="l">ছবি বা অ্যাভাটার (না দিলেও চলবে)</label>
+<div class="pr"><div class="pv" id="pv"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+<div><input type="file" id="fp" accept="image/*" hidden><div class="pb"><button type="button" class="btn" id="fb"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12.5" r="3.5"/></svg>ছবি দিন</button>
+<button type="button" class="btn" id="av"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 14.5c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5h.01M15 9.5h.01"/></svg>অ্যাভাটার বেছে নিন</button>
+<button type="button" class="btn" id="pe" style="display:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0-2-2H2"/></svg>ঠিক করুন</button>
+<button type="button" class="btn dn" id="pr" style="display:none" aria-label="ছবি মুছুন"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/></svg></button></div>
+<p class="nt" style="text-align:left;margin-top:8px">ছবি কোথাও পাঠানো হয় না। শুধু আপনার ব্রাউজারেই থাকে আর কার্ডে বসে।</p></div></div>
+<div class="sv"><span>আপনার লেখা ও ছবি এই ব্রাউজারে নিজে থেকেই সেভ থাকে</span><button type="button" id="rs" style="display:none">সব মুছে নতুন করে শুরু করুন</button></div></div>
+
+<div class="pn"><div class="hd"><span class="n">২</span><h2>সংঘের তথ্য</h2></div>
+<label class="l">উপাধি</label><div class="dd" id="dt"><button type="button" class="inp dd-b" aria-haspopup="listbox" aria-expanded="false"><span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd-m"></div></div>
+<label class="l">সংঘে যোগ দিয়েছেন (সাল)</label><div class="dd" id="dy"><button type="button" class="inp dd-b" aria-haspopup="listbox" aria-expanded="false"><span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd-m"></div></div>
+<label class="l">এ পর্যন্ত কতগুলো বিয়ের প্রস্তাব ফিরিয়েছেন?</label><div class="stp"><button type="button" id="rm" aria-label="কমান"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button><input id="rn" inputmode="numeric" value="৩" aria-label="প্রস্তাবের সংখ্যা"><button type="button" id="rp" aria-label="বাড়ান"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
+<label class="l">আপনার বৈশিষ্ট্য (সর্বোচ্চ ৪টি)</label><div class="chs" id="tr"></div></div>
+
+<div class="pn"><div class="hd"><span class="n">৩</span><h2>থিম</h2></div><div class="ths" id="ths"></div></div>
+</div>
+<aside class="pvw"><div class="pc"><canvas id="cv" width="2160" height="2700" aria-label="চিরকুমার কার্ডের প্রিভিউ"></canvas>
+<div class="fm"><div class="seg" id="fm"><button type="button" class="on" data-f="post">পোস্ট (৪:৫)</button><button type="button" data-f="story">স্টোরি (৯:১৬)</button></div></div>
+<div class="al s" id="al"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg><span>আগে আপনার নাম লিখুন, তারপর ডাউনলোড ও শেয়ার চালু হবে।</span></div>
+<div class="ac"><button class="btn p wd" id="bd" data-nn><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>কার্ড ডাউনলোড করুন</button>
+<button class="btn fb" id="bf" data-nn><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M14 9V7c0-.8.5-1.5 1.6-1.5H17V2.3C16.6 2.2 15.4 2 14 2c-3 0-4.6 1.8-4.6 4.7V9H7v3.6h2.4V22H14v-9.4h2.6L17 9z"/></svg>Facebook</button><button class="btn wa" id="bw" data-nn><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/></svg>WhatsApp</button>
+<button class="btn wd hm" id="bs" data-nn><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>ছবিসহ শেয়ার</button></div>
+<div class="al" id="sh" role="status"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg><span></span></div>
+<p class="nt">এটি একটি মজার কার্ড, কোনো সরকারি পরিচয়পত্র বা সনদ নয়।</p></div></aside></div></main>
+<footer class="ft"><div>কার্ড প্রদানে <b>চিরকুমার ভাতৃ সংঘ</b></div><div>Tasfiqul Alam Pabel</div></footer>
+<div class="mb"><button type="button" class="btn" id="mpv" aria-label="কার্ডের প্রিভিউ দেখুন"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>প্রিভিউ</button><button type="button" class="btn p" id="md" data-nn>ডাউনলোড</button><button type="button" class="btn" id="ms" data-nn>শেয়ার</button></div>
+<div class="ov" role="dialog" aria-modal="true" id="ovp"><div class="pvi"><img id="pi" alt="আপনার কার্ড"><p class="nt" style="color:#fff">এখন পর্যন্ত যা লিখেছেন, কার্ড এমন দেখাচ্ছে</p><button type="button" class="btn" data-c="ovp" style="margin-top:8px">বন্ধ করুন, লেখা চালিয়ে যান</button></div></div>
+<div class="ov" role="dialog" aria-modal="true" id="ovc"><div class="sheet cs"><h3>ছবি ঠিক করুন<button type="button" class="x" data-c="ovc" aria-label="বন্ধ করুন"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></h3><canvas id="cc" width="580" height="660"></canvas><p class="nt">টেনে সরান। স্লাইডার, মাউস হুইল বা দুই আঙুলে ছোট-বড় করুন। মুখটা ডটেড বৃত্তের ভেতরে রাখুন।</p><div class="rg"><input type="range" id="cz" min="1" max="4" step=".01" value="1" aria-label="জুম"></div><div class="ac2"><button type="button" class="btn" id="cr0">রিসেট</button><button type="button" class="btn p" id="cok">ছবি বসান</button></div></div></div>
+<div class="ov" role="dialog" aria-modal="true" id="ova"><div class="sheet"><h3>অ্যাভাটার বেছে নিন<button type="button" class="x" data-c="ova" aria-label="বন্ধ করুন"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></h3><div class="seg" id="at"></div><div class="sk" id="sk"></div><div class="ag" id="ag"></div></div></div>
+<div class="ov" role="dialog" aria-modal="true" id="ovd"><div class="sheet"><h3>কার্ড ডাউনলোড হয়েছে<button type="button" class="x" data-c="ovd" aria-label="বন্ধ করুন"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></h3><p class="nt" style="text-align:left;margin:0 0 10px">Facebook-এ পোস্ট করুন আর বন্ধুদের Tag করুন।</p><textarea class="ta" id="dta" aria-label="ক্যাপশন"></textarea><div class="ac2"><button type="button" class="btn p" id="dcp">ক্যাপশন কপি করুন</button><button type="button" class="btn" id="dot">স্টোরি সাইজ ডাউনলোড</button></div></div></div>
+<div class="tst" id="ts" role="status" aria-live="polite"></div>
+<script>
+/* Protishthan — illustrated avatars for the চিরকুমার কার্ড (no photo needed).
+   Dignified, realistic-proportion flat portraits drawn in code (SVG 290 x 330, the photo-slot ratio):
+   nothing to upload, nothing to license, sharp at any size. window.ProtAvatars = { list, svg, dataUrl, SKINS }. */
+(function(){
+  'use strict';
+  const SKINS = ['#F6D7BC', '#E8B890', '#CF9468', '#A9704A', '#74472A'];
+  const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16); const r = Math.min(255, Math.max(0, ((n >> 16) & 255) * k)) | 0, g = Math.min(255, Math.max(0, ((n >> 8) & 255) * k)) | 0, b = Math.min(255, Math.max(0, (n & 255) * k)) | 0; return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1); };
+  const HAIR = { black: '#1B1613', dark: '#2E1E14', brown: '#4B2F1D', grey: '#8B8F98' };
+
+  /* head: an egg shape, narrower at the chin */
+  const HEAD = 'M93 132C93 94 117 76 145 76C173 76 197 94 197 132C197 170 182 205 145 215C108 205 93 170 93 132Z';
+
+  /* ---------- hair ---------- */
+  const HAIRS = {
+    short: c => ({ back: '', front: `<path d="M91 136C86 92 114 70 146 70C180 70 205 92 199 136C196 114 186 100 170 95C150 101 124 100 106 98C97 108 93 122 91 136Z" fill="${c}"/><path d="M112 88C128 80 156 80 176 90" stroke="${shade(c, 1.9)}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".35"/>` }),
+    side:  c => ({ back: '', front: `<path d="M90 138C83 90 118 64 158 69C194 74 208 104 199 138C197 116 188 101 170 96C146 104 118 98 104 106C96 114 92 126 90 138Z" fill="${c}"/><path d="M104 100C128 84 160 82 184 98" stroke="${shade(c, 1.9)}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".35"/>` }),
+    curly: c => { let s = ''; for(let i = 0; i < 12; i++){ const a = Math.PI * (1.06 + i * 0.077); s += `<circle cx="${145 + Math.cos(a) * 58}" cy="${124 + Math.sin(a) * 56}" r="19" fill="${c}"/>`; } return { back: '', front: s + `<path d="M98 112C118 98 172 98 192 112L192 100C170 88 120 88 98 100Z" fill="${c}"/>` }; },
+    long:  c => ({ back: `<path d="M86 136C70 204 78 266 116 286L174 286C212 266 220 204 204 136Z" fill="${c}"/>`, front: `<path d="M91 138C88 92 116 72 146 72C178 72 204 92 199 138C190 114 172 102 148 104C124 104 100 114 91 138Z" fill="${c}"/><path d="M146 74C150 90 156 100 170 106" stroke="${shade(c, 1.8)}" stroke-width="3" fill="none" opacity=".3"/>` }),
+    bun:   c => ({ back: `<circle cx="145" cy="60" r="24" fill="${c}"/>`, front: `<path d="M91 138C88 92 116 72 146 72C178 72 204 92 199 138C190 114 172 102 148 104C124 104 100 114 91 138Z" fill="${c}"/><rect x="128" y="76" width="34" height="7" rx="3.5" fill="${shade(c, 2.2)}"/>` }),
+    pony:  c => ({ back: `<path d="M194 112C244 124 250 208 224 250C220 212 208 176 196 148Z" fill="${c}"/>`, front: `<path d="M91 138C88 92 116 72 146 72C178 72 204 92 199 138C190 114 172 102 148 104C124 104 100 114 91 138Z" fill="${c}"/>` }),
+    bald:  () => ({ back: '', front: '' })
+  };
+  /* beard: stubble / short / full */
+  const BEARD = {
+    stubble: c => `<path d="M96 152C96 194 118 212 145 214C172 212 194 194 194 152C190 174 178 186 166 188C156 182 134 182 124 188C112 186 100 174 96 152Z" fill="${c}" opacity=".28"/>`,
+    short:   c => `<path d="M95 148C94 196 118 216 145 218C172 216 196 196 195 148C191 172 180 184 168 186C158 180 132 180 122 186C110 184 99 172 95 148Z" fill="${c}"/><path d="M128 178C136 172 154 172 162 178C154 176 136 176 128 178Z" fill="${c}"/>`
+  };
+
+  /* ---------- outfits ---------- */
+  const BODY = 'M12 330C12 278 56 252 112 246L178 246C234 252 278 278 278 330Z';
+  const OUTFITS = {
+    shirt:   (c, a) => `<path d="${BODY}" fill="#F8FAFC"/><path d="M120 246L145 286L128 252ZM170 246L145 286L162 252Z" fill="#E8EDF3" stroke="#CBD5E1" stroke-width="1.5"/>` + (a ? `<path d="M139 262H151L149 272H141Z" fill="${a}"/><path d="M141 272H149L154 322L145 330L136 322Z" fill="${a}"/>` : ''),
+    blazer:  (c, a) => `<path d="${BODY}" fill="${c}"/><path d="M121 246L145 304L169 246Z" fill="#F8FAFC"/><path d="M110 248L142 308L118 330L74 330ZM180 248L148 308L172 330L216 330Z" fill="${shade(c, .76)}"/>` + (a ? `<path d="M140 266H150L148 276H142Z" fill="${a}"/><path d="M142 276H148L152 324L145 330L138 324Z" fill="${a}"/>` : ''),
+    gown:    () => `<path d="${BODY}" fill="#1F1F25"/><path d="M121 246L98 330M169 246L192 330" stroke="#E8B923" stroke-width="12" stroke-linecap="round"/><path d="M121 246L145 288L169 246Z" fill="#F8FAFC"/>`,
+    coat:    c => `<path d="${BODY}" fill="#F8FAFC"/><path d="M121 246L145 300L169 246Z" fill="${c}"/><path d="M110 248L142 308L118 330L74 330ZM180 248L148 308L172 330L216 330Z" fill="#E6ECF2"/><path d="M121 252C104 290 134 320 145 304C156 320 186 290 169 252" stroke="#334155" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="145" cy="306" r="7.5" fill="#94A3B8" stroke="#334155" stroke-width="3"/>`,
+    hoodie:  c => `<path d="${BODY}" fill="${c}"/><path d="M100 252C112 232 178 232 190 252C174 264 116 264 100 252Z" fill="${shade(c, .8)}"/><path d="M134 262L132 300M156 262L158 300" stroke="#F1F5F9" stroke-width="3.5" stroke-linecap="round"/>`,
+    tee:     c => `<path d="${BODY}" fill="${c}"/><path d="M122 246C130 268 160 268 168 246" fill="none" stroke="${shade(c, .72)}" stroke-width="4.5"/>`,
+    panjabi: c => `<path d="${BODY}" fill="${c}"/><path d="M126 246L145 264L164 246" fill="none" stroke="${shade(c, .74)}" stroke-width="5"/><path d="M130 248L145 262L160 248" fill="none" stroke="#D4AF37" stroke-width="2.2"/><path d="M145 264L145 330" stroke="${shade(c, .8)}" stroke-width="2.6"/><circle cx="145" cy="280" r="3" fill="#D4AF37"/><circle cx="145" cy="300" r="3" fill="#D4AF37"/><circle cx="145" cy="320" r="3" fill="#D4AF37"/>`,
+    saree:   c => `<path d="${BODY}" fill="${shade(c, .85)}"/><path d="M52 330L190 246L222 270L128 330Z" fill="${c}"/><path d="M52 330L190 246L200 254L76 330Z" fill="#E8B923"/><path d="M114 246C130 270 160 270 176 246" fill="none" stroke="${shade(c, .6)}" stroke-width="4.5"/>`,
+    kameez:  c => `<path d="${BODY}" fill="${c}"/><path d="M120 246C130 272 160 272 170 246" fill="none" stroke="${shade(c, .7)}" stroke-width="4.5"/><path d="M130 252L145 270L160 252" fill="none" stroke="#E8B923" stroke-width="2"/>`
+  };
+
+  /* ---------- accessories ---------- */
+  const ACC = {
+    glasses:    () => `<g fill="rgba(255,255,255,.18)" stroke="#27272A" stroke-width="3.2"><rect x="103" y="127" width="40" height="29" rx="11"/><rect x="147" y="127" width="40" height="29" rx="11"/></g><path d="M143 138H147M103 134L94 130M187 134L196 130" stroke="#27272A" stroke-width="3.2" stroke-linecap="round"/>`,
+    gradCap:    () => `<path d="M104 90V110Q145 128 186 110V90Q145 104 104 90Z" fill="#26262C"/><path d="M145 46L238 80L145 112L52 80Z" fill="#17171C"/><path d="M145 80L222 84V122" stroke="#E8B923" stroke-width="3.2" fill="none" stroke-linecap="round"/><circle cx="222" cy="126" r="5.5" fill="#E8B923"/>`,
+    topi:       () => `<path d="M99 104C102 76 188 76 191 104L192 110C176 118 114 118 98 110Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/><path d="M118 100L127 93L136 100L127 107ZM154 100L163 93L172 100L163 107Z" fill="none" stroke="#9AA6B6" stroke-width="1.8"/><path d="M104 108Q145 118 186 108" stroke="#E2E8F0" stroke-width="2" fill="none"/>`,
+    hardhat:    () => `<path d="M93 108C93 58 197 58 197 108Z" fill="#F5C518"/><rect x="83" y="106" width="124" height="10" rx="5" fill="#DDAA0B"/><rect x="139" y="66" width="12" height="40" fill="#DDAA0B" opacity=".6"/>`,
+    headphones: () => `<path d="M93 132C88 66 202 66 197 132" stroke="#3F3F46" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="82" y="124" width="17" height="34" rx="8" fill="#52525B"/><rect x="191" y="124" width="17" height="34" rx="8" fill="#52525B"/>`,
+    book:       () => `<rect x="86" y="276" width="118" height="56" rx="5" fill="#1E4DB7"/><rect x="86" y="276" width="13" height="56" rx="4" fill="#173E96"/><rect x="108" y="288" width="78" height="6" rx="3" fill="#BFD2F8"/><rect x="108" y="302" width="52" height="6" rx="3" fill="#BFD2F8"/>`,
+    dupatta:    c => `<path d="M64 270C62 200 80 130 100 112L112 118C98 150 92 196 98 262Z" fill="${c}"/><path d="M226 270C228 200 210 130 190 112L178 118C192 150 198 196 192 262Z" fill="${c}"/>`,
+    stethoscope: () => ''
+  };
+
+  /* ---------- face ---------- */
+  const eyes = (fem, lash) => {
+    const eye = x => `<path d="M${x - 12} 138Q${x} 127 ${x + 12} 138Q${x} 147 ${x - 12} 138Z" fill="#fff"/><circle cx="${x}" cy="138" r="5.4" fill="#2B1B12"/><circle cx="${x + 1.8}" cy="136" r="1.7" fill="#fff"/><path d="M${x - 13} 137Q${x} 125 ${x + 13} 137" stroke="#1F1612" stroke-width="2.6" fill="none" stroke-linecap="round"/>`;
+    return eye(123) + eye(167) + (lash ? `<path d="M111 137L106 133M179 137L184 133" stroke="#1F1612" stroke-width="2.2" stroke-linecap="round"/>` : '');
+  };
+  const smile = (fem) => fem
+    ? `<path d="M129 184Q145 196 161 184Q145 189 129 184Z" fill="#B8495F"/><path d="M131 184Q145 190 159 184" stroke="#9D3A50" stroke-width="2" fill="none" stroke-linecap="round"/>`
+    : `<path d="M130 183Q145 193 160 183" stroke="#9A4A4A" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M137 189Q145 192 153 189" stroke="#C98B8B" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>`;
+
+  /* ---------- builder ---------- */
+  function svg(spec, skinIdx){
+    const skin = SKINS[skinIdx == null ? 1 : skinIdx], sk2 = shade(skin, .84);
+    const hairC = HAIR[spec.hairColor || 'black'];
+    const hair = (HAIRS[spec.hair || 'short'] || HAIRS.short)(hairC);
+    const hijab = spec.hijab, fem = !!spec.fem;
+    const bg = spec.bg || ['#E0ECFF', '#C7DAFB'];
+    let o = `<svg xmlns="http://www.w3.org/2000/svg" width="580" height="660" viewBox="0 0 290 330">`;
+    o += `<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${bg[0]}"/><stop offset="1" stop-color="${bg[1]}"/></linearGradient></defs><rect width="290" height="330" fill="url(#bg)"/>`;
+    o += `<circle cx="236" cy="54" r="48" fill="#fff" opacity=".2"/><circle cx="36" cy="226" r="64" fill="#fff" opacity=".12"/>`;
+    if(spec.dupatta) o += ACC.dupatta(spec.dupatta);
+    if(hijab) o += `<path d="M64 168C56 100 98 54 145 54C192 54 234 100 226 168C228 222 212 258 194 282L96 282C78 258 62 222 64 168Z" fill="${hijab}"/>`;
+    else o += hair.back;
+    o += (OUTFITS[spec.outfit || 'shirt'] || OUTFITS.shirt)(spec.outfitColor || '#1F3A68', spec.accent);
+    if(hijab) o += `<path d="M62 266C80 296 112 306 145 306C178 306 210 296 228 266C206 252 176 248 145 248C114 248 84 252 62 266Z" fill="${shade(hijab, .9)}"/>`;
+    o += `<path d="M127 196H163V246C156 258 134 258 127 246Z" fill="${shade(skin, .94)}"/><path d="M127 212Q145 232 163 212V196H127Z" fill="${sk2}" opacity=".7"/>`;
+    if(!hijab) o += `<ellipse cx="92" cy="140" rx="7" ry="12" fill="${skin}"/><ellipse cx="198" cy="140" rx="7" ry="12" fill="${skin}"/>`;
+    if(hijab) o += `<ellipse cx="145" cy="144" rx="53" ry="66" fill="${shade(hijab, .82)}"/><ellipse cx="145" cy="148" rx="46" ry="58" fill="${skin}"/>`;
+    else o += `<path d="${HEAD}" fill="${skin}"/><path d="M197 132C197 170 182 205 145 215C176 200 188 170 188 132Z" fill="${shade(skin, .9)}" opacity=".45"/>`;
+    if(!hijab) o += hair.front;
+    if(spec.beard) o += BEARD[spec.beard](hairC);
+    if(spec.blush) o += `<circle cx="110" cy="160" r="10" fill="#F08A9A" opacity=".22"/><circle cx="180" cy="160" r="10" fill="#F08A9A" opacity=".22"/>`;
+    const browC = hijab ? '#3A3340' : shade(hairC, 1.05);
+    o += fem
+      ? `<path d="M107 125Q122 114 138 122M152 122Q168 114 183 125" stroke="${browC}" stroke-width="3" fill="none" stroke-linecap="round"/>`
+      : `<path d="M106 124Q122 114 139 122M151 122Q168 114 184 124" stroke="${browC}" stroke-width="4.4" fill="none" stroke-linecap="round"/>`;
+    o += `<path d="M145 140C141 154 140 162 145 166C148 168 152 166 154 163" stroke="${shade(skin, .7)}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+    o += eyes(fem, fem);
+    o += smile(fem);
+    (spec.acc || []).forEach(a => { if(ACC[a]) o += ACC[a](); });
+    return o + '</svg>';
+  }
+  const dataUrl = (spec, skinIdx) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg(spec, skinIdx));
+
+  /* ---------- the ready-made set ---------- */
+  const B = (a, b) => [a, b];
+  const list = [
+    // professional
+    { id: 'grad-m',    group: 'pro',     label: 'স্নাতক',            spec: { hair: 'short', outfit: 'gown', acc: ['gradCap'], bg: B('#E0ECFF', '#C7DAFB') } },
+    { id: 'grad-f',    group: 'pro',     label: 'স্নাতক',            spec: { hair: 'long', fem: true, outfit: 'gown', acc: ['gradCap'], bg: B('#FBE4EF', '#F5C8DD') } },
+    { id: 'grad-h',    group: 'pro',     label: 'হিজাবি স্নাতক',      spec: { hijab: '#6D4FC2', fem: true, outfit: 'gown', acc: ['gradCap'], bg: B('#ECE7FB', '#D9CFF5') } },
+    { id: 'doctor-m',  group: 'pro',     label: 'ডাক্তার',            spec: { hair: 'side', outfit: 'coat', outfitColor: '#2A9D8F', bg: B('#D8F3EE', '#B4E6DE') } },
+    { id: 'doctor-f',  group: 'pro',     label: 'ডাক্তার',            spec: { hair: 'bun', fem: true, outfit: 'coat', outfitColor: '#2A9D8F', bg: B('#DDEFFB', '#BADCF3') } },
+    { id: 'doctor-h',  group: 'pro',     label: 'ডাক্তার',            spec: { hijab: '#1F6F78', fem: true, outfit: 'coat', outfitColor: '#2A9D8F', bg: B('#DFF3F4', '#BCE3E6') } },
+    { id: 'teacher-m', group: 'pro',     label: 'শিক্ষক',             spec: { hair: 'side', hairColor: 'dark', beard: 'stubble', outfit: 'blazer', outfitColor: '#2F3E55', accent: '#9B2C2C', acc: ['glasses'], bg: B('#FBF0D2', '#F3DDA0') } },
+    { id: 'teacher-f', group: 'pro',     label: 'শিক্ষিকা',           spec: { hair: 'bun', fem: true, outfit: 'blazer', outfitColor: '#7A2E52', acc: ['glasses'], bg: B('#FBE6EA', '#F4C9D2') } },
+    { id: 'engineer',  group: 'pro',     label: 'ইঞ্জিনিয়ার',        spec: { hair: 'short', outfit: 'shirt', accent: '#2563EB', acc: ['hardhat'], bg: B('#FDEBD3', '#F8D3A3') } },
+    { id: 'business',  group: 'pro',     label: 'উদ্যোক্তা',          spec: { hair: 'side', hairColor: 'dark', beard: 'short', outfit: 'blazer', outfitColor: '#1B2438', accent: '#2563EB', bg: B('#E3E7F8', '#C9D1F0') } },
+    { id: 'scholar',   group: 'pro',     label: 'গবেষক',              spec: { hair: 'pony', fem: true, outfit: 'coat', outfitColor: '#5B63C7', acc: ['glasses'], bg: B('#EDE6F8', '#DCCFF0') } },
+    { id: 'professor', group: 'pro',     label: 'অধ্যাপক',            spec: { hair: 'short', hairColor: 'grey', beard: 'short', outfit: 'blazer', outfitColor: '#3B3F4A', accent: '#7A2E2E', acc: ['glasses'], bg: B('#EEE8DC', '#DDD2BC') } },
+    // traditional
+    { id: 'panjabi',   group: 'trad',    label: 'পাঞ্জাবি',           spec: { hair: 'side', hairColor: 'dark', outfit: 'panjabi', outfitColor: '#EDE7DB', bg: B('#E3F1E6', '#C5E2CC') } },
+    { id: 'panjabi-t', group: 'trad',    label: 'পাঞ্জাবি-টুপি',      spec: { hair: 'short', hairColor: 'dark', beard: 'short', outfit: 'panjabi', outfitColor: '#F3F0E8', acc: ['topi'], bg: B('#DDEFE2', '#B9DCC4') } },
+    { id: 'panjabi-n', group: 'trad',    label: 'পাঞ্জাবি',           spec: { hair: 'short', outfit: 'panjabi', outfitColor: '#2E4A7D', bg: B('#E6ECF8', '#CBD7EE') } },
+    { id: 'saree',     group: 'trad',    label: 'শাড়ি',              spec: { hair: 'bun', fem: true, outfit: 'saree', outfitColor: '#B3202F', blush: true, bg: B('#FBF1D3', '#F2DE9F') } },
+    { id: 'kameez',    group: 'trad',    label: 'ওড়না',              spec: { hair: 'long', fem: true, outfit: 'kameez', outfitColor: '#3F8F72', dupatta: '#E8B923', bg: B('#E0F3EA', '#BDE3D0') } },
+    { id: 'hijab-g',   group: 'trad',    label: 'হিজাব',              spec: { hijab: '#2F5D8A', fem: true, outfit: 'kameez', outfitColor: '#E8EEF5', bg: B('#E1EAF6', '#C4D5EA') } },
+    // student
+    { id: 'stu-m',     group: 'student', label: 'শিক্ষার্থী',         spec: { hair: 'short', outfit: 'hoodie', outfitColor: '#3D6FB6', acc: ['book'], bg: B('#E0ECFF', '#C7DAFB') } },
+    { id: 'stu-f',     group: 'student', label: 'শিক্ষার্থী',         spec: { hair: 'long', hairColor: 'dark', fem: true, outfit: 'tee', outfitColor: '#E07A9A', acc: ['book'], blush: true, bg: B('#FBE4EF', '#F5C8DD') } },
+    { id: 'stu-h',     group: 'student', label: 'শিক্ষার্থী',         spec: { hijab: '#8A5CC2', fem: true, outfit: 'tee', outfitColor: '#F3EAFB', acc: ['book'], bg: B('#EEE6F8', '#DCCCF0') } },
+    { id: 'stu-g',     group: 'student', label: 'বইপ্রেমী',           spec: { hair: 'curly', outfit: 'tee', outfitColor: '#2F8F6B', acc: ['glasses', 'book'], bg: B('#DEF3E8', '#BDE5CF') } },
+    { id: 'stu-music', group: 'student', label: 'সঙ্গীতপ্রেমী',       spec: { hair: 'side', hairColor: 'dark', outfit: 'hoodie', outfitColor: '#333B48', acc: ['headphones'], bg: B('#E3E7F2', '#C9D0E3') } }
+  ];
+
+  window.ProtAvatars = { list, svg, dataUrl, SKINS };
+})();
+
+</script>
+<script>
+const $=i=>document.getElementById(i),bn=x=>String(x).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]),en=s=>String(s).replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d));
+const TI=['আজীবন চিরকুমার','পাকা চিরকুমার','স্বাধীন পুরুষ','সংসারবিমুখ সদস্য','ঝাড়া হাত-পা'];
+const TR=['রান্নায় পটু','গেমার','রাতজাগা','ভ্রমণপ্রেমী','ফ্রিল্যান্সার','বন্ধুবৎসল','চায়ের নেশা','দাওয়াতখোর'];
+const TH={maroon:{n:'মেরুন',bg:['#3B0A1E','#7A1F3D'],ac:'#9F1239',g:'#F6C75E'},night:{n:'রাতের আকাশ',bg:['#0A1628','#1A3570'],ac:'#2563EB',g:'#FBBF24'},green:{n:'সবুজ',bg:['#0B3818','#2F8A3A'],ac:'#2E7D32',g:'#FDE047'},black:{n:'কালো-সোনালি',bg:['#0B0B10','#2B2211'],ac:'#B8860B',g:'#F5C542'},plat:{n:'প্ল্যাটিনাম',bg:['#1F2937','#64748B'],ac:'#475569',g:'#E5E7EB'},flag:{n:'লাল-সবুজ',bg:['#00382A','#006A4E'],ac:'#D61F3A',g:'#FFE08A',disc:'#F42A41',sw:'radial-gradient(circle at 44% 50%,#F42A41 0 27%,transparent 28%),linear-gradient(135deg,#00382A,#006A4E)'},gold:{n:'সোনালি',bg:['#451A03','#B45309'],ac:'#B45309',g:'#FDE68A'}};
+const Y=new Date().getFullYear(),KEY='chirokumar_card_v1',S={name:'',ti:0,yr:Y-4,rj:3,tr:new Set(),th:'maroon',fm:'post'},PH={zoom:1,ox:0,oy:0};
+let IMG=null,PD='',tt,restoring=false,touched=false,sv0=0,no='';
+try{no=localStorage.getItem('ck_no')||''}catch(e){}if(!no){no=String(100000+Math.random()*900000|0);try{localStorage.setItem('ck_no',no)}catch(e){}}
+function toast(m){const t=$('ts');t.textContent=m;t.classList.add('s');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('s'),2400)}
+const DDF={};
+function dd(id,items,get,pick){const b=$(id),m=b.querySelector('.dd-m'),s=b.querySelector('span');
+ const fill=DDF[id]=()=>{s.textContent=get();m.innerHTML=items.map((x,i)=>'<button type="button" data-i="'+i+'" class="'+(get()===x?'on':'')+'">'+x+'</button>').join('')};fill();
+ b.querySelector('.dd-b').onclick=e=>{e.stopPropagation();const o=b.classList.contains('o');document.querySelectorAll('.dd.o').forEach(d=>d.classList.remove('o'));if(!o){b.classList.add('o');const on=m.querySelector('.on');if(on)m.scrollTop=on.offsetTop-80}};
+ m.onclick=e=>{const k=e.target.closest('button');if(!k)return;pick(items[k.dataset.i],+k.dataset.i);fill();b.classList.remove('o');draw()}}
+document.addEventListener('click',()=>document.querySelectorAll('.dd.o').forEach(d=>d.classList.remove('o')));
+const YL=[];for(let y=Y;y>=1990;y--)YL.push(bn(y));
+dd('dt',TI,()=>TI[S.ti],(v,i)=>S.ti=i);dd('dy',YL,()=>bn(S.yr),v=>S.yr=+en(v));
+$('tr').innerHTML=TR.map(t=>'<button type="button" class="ch">'+t+'</button>').join('');
+const paintTr=()=>document.querySelectorAll('#tr .ch').forEach(x=>x.classList.toggle('on',S.tr.has(x.textContent)));
+$('tr').onclick=e=>{const c=e.target.closest('.ch');if(!c)return;const t=c.textContent;if(!S.tr.has(t)&&S.tr.size>=4){toast('সর্বোচ্চ ৪টি বেছে নিতে পারবেন');return}S.tr.has(t)?S.tr.delete(t):S.tr.add(t);paintTr();draw()};
+$('ths').innerHTML=Object.entries(TH).map(([k,t])=>'<button type="button" class="th" data-k="'+k+'"><i style="background:'+(t.sw||'linear-gradient(135deg,'+t.bg[0]+','+t.bg[1]+')')+'"></i>'+t.n+'</button>').join('');
+const paintTh=()=>document.querySelectorAll('.th').forEach(x=>x.classList.toggle('on',x.dataset.k===S.th));
+$('ths').onclick=e=>{const b=e.target.closest('.th');if(!b)return;S.th=b.dataset.k;paintTh();draw()};
+const paintFm=()=>document.querySelectorAll('#fm button').forEach(x=>x.classList.toggle('on',x.dataset.f===S.fm));
+$('fm').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.fm=b.dataset.f;paintFm();draw()};
+$('nm').oninput=e=>{S.name=e.target.value;draw()};
+function sl(el){el.style.setProperty('--p',(el.value-el.min)/(el.max-el.min)*100+'%')}
+function setRj(v,fi){v=Math.max(0,Math.round(+v)||0);S.rj=v;if(!fi)$('rn').value=bn(v);draw()}
+$('rm').onclick=()=>setRj(S.rj-1);$('rp').onclick=()=>setRj(S.rj+1);
+$('rn').oninput=e=>{const t=en(e.target.value).replace(/\D/g,'').slice(0,5);e.target.value=t?bn(t):'';setRj(t,true)};$('rn').onblur=e=>e.target.value=bn(S.rj);
+/* photo + crop */
+function geom(im,x,y,w,h,s){const b=Math.max(w/im.width,h/im.height)*s.zoom,dw=im.width*b,dh=im.height*b,mx=Math.max(0,(dw-w)/2/w),my=Math.max(0,(dh-h)/2/h);s.ox=Math.min(mx,Math.max(-mx,s.ox));s.oy=Math.min(my,Math.max(-my,s.oy));return{dx:x+w/2+s.ox*w-dw/2,dy:y+h/2+s.oy*h-dh/2,dw,dh}}
+function dp(cx,im,x,y,w,h,s){const g=geom(im,x,y,w,h,s);cx.imageSmoothingQuality='high';cx.drawImage(im,g.dx,g.dy,g.dw,g.dh)}
+const PH0=$('pv').innerHTML;
+function thumb(){const t=document.createElement('canvas');t.width=144;t.height=164;dp(t.getContext('2d'),IMG,0,0,144,164,PH);$('pv').innerHTML='';$('pv').appendChild(t)}
+function shrink(im){try{const k=Math.min(1,1000/Math.max(im.width,im.height)),t=document.createElement('canvas');t.width=Math.round(im.width*k);t.height=Math.round(im.height*k);t.getContext('2d').drawImage(im,0,0,t.width,t.height);return t.toDataURL('image/jpeg',.86)}catch(e){return''}}
+function setImg(im,pd,crop){IMG=im;PD=pd;PH.zoom=1;PH.ox=0;PH.oy=0;$('fb').lastChild.textContent='ছবি বদলান';$('pr').style.display='inline-flex';$('pe').style.display=crop?'inline-flex':'none';thumb();draw()}
+$('fb').onclick=()=>$('fp').click();
+$('fp').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{setImg(im,shrink(im),true);openCrop()};im.src=URL.createObjectURL(f);e.target.value=''};
+$('pr').onclick=()=>{IMG=null;PD='';$('pv').innerHTML=PH0;$('fb').lastChild.textContent='ছবি দিন';$('pr').style.display='none';$('pe').style.display='none';draw()};
+$('pe').onclick=()=>openCrop();
+const cc=$('cc'),cx2=cc.getContext('2d');let bk,raf;
+function openCrop(){if(!IMG)return;bk={...PH};$('cz').value=PH.zoom;sl($('cz'));$('ovc').classList.add('s');rc()}
+function closeCrop(ok){if(!ok&&bk)Object.assign(PH,bk);$('ovc').classList.remove('s');if(IMG){thumb();draw()}}
+function rc(){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const W=cc.width,H=cc.height;cx2.fillStyle='#0F172A';cx2.fillRect(0,0,W,H);dp(cx2,IMG,0,0,W,H,PH);cx2.strokeStyle='rgba(255,255,255,.35)';cx2.lineWidth=1;for(let i=1;i<3;i++){cx2.beginPath();cx2.moveTo(W*i/3,0);cx2.lineTo(W*i/3,H);cx2.moveTo(0,H*i/3);cx2.lineTo(W,H*i/3);cx2.stroke()}cx2.setLineDash([8,8]);cx2.strokeStyle='rgba(255,255,255,.55)';cx2.lineWidth=2;cx2.beginPath();cx2.ellipse(W/2,H*.4,W*.24,H*.24,0,0,7);cx2.stroke();cx2.setLineDash([]);draw()})}
+function setZ(z,fx,fy){const k=Math.min(4,Math.max(1,z))/PH.zoom;z=PH.zoom*k;if(fx!==undefined){PH.ox=(PH.ox-fx)*k+fx;PH.oy=(PH.oy-fy)*k+fy}else{PH.ox*=k;PH.oy*=k}PH.zoom=z;$('cz').value=z;sl($('cz'));rc()}
+$('cz').oninput=e=>setZ(+e.target.value);$('cr0').onclick=()=>{PH.zoom=1;PH.ox=0;PH.oy=0;$('cz').value=1;sl($('cz'));rc()};$('cok').onclick=()=>closeCrop(true);
+const pt=new Map();let p0=null;
+cc.onpointerdown=e=>{cc.setPointerCapture(e.pointerId);pt.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pt.size===2){const[a,b]=[...pt.values()];p0={d:Math.hypot(a.x-b.x,a.y-b.y),z:PH.zoom}}};
+cc.onpointermove=e=>{if(!pt.has(e.pointerId))return;const pv=pt.get(e.pointerId),cu={x:e.clientX,y:e.clientY};pt.set(e.pointerId,cu);const r=cc.getBoundingClientRect();if(pt.size===2&&p0){const[a,b]=[...pt.values()];setZ(p0.z*Math.hypot(a.x-b.x,a.y-b.y)/p0.d);return}PH.ox+=(cu.x-pv.x)/r.width;PH.oy+=(cu.y-pv.y)/r.height;rc()};
+['pointerup','pointercancel','pointerleave'].forEach(v=>cc.addEventListener(v,e=>{pt.delete(e.pointerId);if(pt.size<2)p0=null}));
+cc.addEventListener('wheel',e=>{e.preventDefault();const r=cc.getBoundingClientRect();setZ(PH.zoom*Math.exp(-e.deltaY*.0015),(e.clientX-r.left)/r.width-.5,(e.clientY-r.top)/r.height-.5)},{passive:false});
+/* avatars (from avatars.js) */
+let AS=1,AT='all';try{const k=localStorage.getItem('ck_skin');if(k!==null&&+k>=0&&+k<5)AS=+k}catch(e){}
+function rav(){const A=window.ProtAvatars;if(!A)return;const TB=[['all','সব'],['pro','পেশাদার'],['trad','ঐতিহ্যবাহী'],['student','শিক্ষার্থী']];
+ $('at').innerHTML=TB.map(t=>'<button type="button" class="'+(AT===t[0]?'on':'')+'" data-t="'+t[0]+'">'+t[1]+'</button>').join('');
+ $('sk').innerHTML='<span>ত্বকের রং</span>'+A.SKINS.map((k,i)=>'<button type="button" aria-label="ত্বকের রং '+bn(i+1)+'" class="'+(AS===i?'on':'')+'" style="background:'+k+'" data-s="'+i+'"></button>').join('');
+ $('ag').innerHTML=A.list.filter(a=>AT==='all'||a.group===AT).map(a=>{const u=A.dataUrl(a.spec,AS);return'<button type="button" class="ai'+(PD===u?' sel':'')+'" data-id="'+a.id+'"><img alt="" loading="lazy" src="'+u+'"><span>'+a.label+'</span></button>'}).join('')}
+$('av').onclick=()=>{rav();$('ova').classList.add('s')};
+$('at').onclick=e=>{const b=e.target.closest('button');if(b){AT=b.dataset.t;rav()}};
+$('sk').onclick=e=>{const b=e.target.closest('button');if(b){AS=+b.dataset.s;try{localStorage.setItem('ck_skin',AS)}catch(x){}rav()}};
+$('ag').onclick=e=>{const b=e.target.closest('.ai');if(!b)return;const A=window.ProtAvatars,a=A.list.find(x=>x.id===b.dataset.id),u=A.dataUrl(a.spec,AS),im=new Image();im.onload=()=>{setImg(im,u,false);$('ova').classList.remove('s');toast('অ্যাভাটার বসানো হয়েছে')};im.src=u};
+/* canvas */
+const cv=$('cv'),QS=2,F=(w,p)=>w+' '+p+"px 'Inter','Hind Siliguri',sans-serif";let c=cv.getContext('2d');
+function rr(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function fit(t,m){if(c.measureText(t).width<=m)return t;while(t.length>1&&c.measureText(t+'…').width>m)t=t.slice(0,-1);return t+'…'}
+function pill(x,y,t,bg,fg,f,px,h){c.font=f;const w=c.measureText(t).width+px*2;rr(x,y,w,h,h/2);c.fillStyle=bg;c.fill();c.fillStyle=fg;c.textBaseline='middle';c.fillText(t,x+px,y+h/2+1);c.textBaseline='alphabetic';return w}
+const SITE_URL='https://pabel.dev/chirokumar-card';/* apnar domain hole shudhu eta bodlan: QR, footer ar micro-print sob auto bodle jabe */
+const SITE_HOST=(()=>{try{return new URL(SITE_URL).host}catch(e){return''}})(),SITE_LABEL=SITE_URL.replace(/^https?:\/\//,'').replace(/\/$/,'');
+let SC=null;
+function arcText(ch,r,top,gap){const ws=ch.map(x=>c.measureText(x).width),tot=ws.reduce((a,b)=>a+b,0)+gap*(ch.length-1);let acc=0;ch.forEach((t,i)=>{const mid=(acc+ws[i]/2)/r,a=top?-Math.PI/2-tot/2/r+mid:Math.PI/2+tot/2/r-mid;c.save();c.rotate(top?a+Math.PI/2:a-Math.PI/2);c.fillText(t,0,top?-r:r);c.restore();acc+=ws[i]+gap})}
+function sealInk(r,col){c.save();c.strokeStyle=col;c.fillStyle=col;c.lineWidth=5;c.beginPath();c.arc(0,0,r,0,7);c.stroke();c.lineWidth=1.6;c.beginPath();c.arc(0,0,r-9,0,7);c.stroke();c.lineWidth=2;c.beginPath();c.arc(0,0,r*.56,0,7);c.stroke();c.textAlign='center';c.textBaseline='middle';
+ c.font=F(700,Math.round(r*.25));arcText(['চি','র','কু','মা','র',' ','ভা','তৃ',' ','সং','ঘ'],r*.73,true,r*.04);
+ c.font='800 '+Math.round(r*.14)+'px Inter,sans-serif';arcText('CHIROKUMAR CARD'.split(''),r*.78,false,r*.035);
+ [0,Math.PI].forEach(a=>{c.beginPath();c.arc(Math.cos(a)*r*.78,Math.sin(a)*r*.78,r*.045,0,7);c.fill()});
+ c.save();c.translate(-r*.28,-r*.28);c.scale(r*.56/24,r*.56/24);c.lineWidth=2.4;c.lineJoin='round';c.lineCap='round';c.stroke(new Path2D('M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z'));c.stroke(new Path2D('M4 4l16 16'));c.restore();
+ c.textAlign='left';c.textBaseline='alphabetic';c.restore()}
+function seal(x,y,r,col){if(!SC||SC.k!==col+r){const sz=Math.ceil(r*2+24),off=document.createElement('canvas');off.width=off.height=sz*QS;const m=c;c=off.getContext('2d');c.setTransform(QS,0,0,QS,0,0);c.translate(sz/2,sz/2);sealInk(r,col);c.setTransform(QS,0,0,QS,0,0);c.globalCompositeOperation='destination-out';let sd=7;const rn=()=>(sd=sd*16807%2147483647)/2147483647;
+ for(let i=0;i<900;i++){c.globalAlpha=.25+rn()*.6;c.beginPath();c.arc(rn()*sz,rn()*sz,rn()*2.2+.4,0,7);c.fill()}for(let i=0;i<14;i++){c.globalAlpha=.18+rn()*.25;c.beginPath();c.ellipse(rn()*sz,rn()*sz,8+rn()*26,3+rn()*9,rn()*Math.PI,0,7);c.fill()}c=m;SC={k:col+r,img:off,sz}}
+ c.save();c.translate(x,y);c.rotate(-.2);c.globalAlpha=.78;c.globalCompositeOperation='multiply';c.drawImage(SC.img,-SC.sz/2,-SC.sz/2,SC.sz,SC.sz);c.restore()}
+function goldChip(x,y){const g=c.createLinearGradient(x,y,x+78,y+58);g.addColorStop(0,'#FDE68A');g.addColorStop(.5,'#F59E0B');g.addColorStop(1,'#FCD34D');rr(x,y,78,58,12);c.fillStyle=g;c.fill();c.strokeStyle='rgba(120,53,15,.45)';c.lineWidth=2;c.beginPath();c.moveTo(x+26,y);c.lineTo(x+26,y+58);c.moveTo(x+52,y);c.lineTo(x+52,y+58);c.moveTo(x,y+29);c.lineTo(x+26,y+29);c.moveTo(x+52,y+29);c.lineTo(x+78,y+29);c.stroke();rr(x+26,y+14,26,30,6);c.stroke()}
+function nfc(x,y,col){c.save();c.translate(x,y);c.strokeStyle=col;c.lineWidth=4.5;c.lineCap='round';c.globalAlpha=.85;for(let i=0;i<4;i++){c.beginPath();c.arc(-14,0,6+i*9,-.85,.85);c.stroke()}c.restore()}
+function microLine(x,y,w){c.save();c.font='700 9px Inter,sans-serif';c.fillStyle='rgba(15,23,42,.4)';const t='CHIROKUMAR CARD · '+SITE_HOST.toUpperCase()+' · ';let l='';while(c.measureText(l).width<w)l+=t;c.beginPath();c.rect(x,y-11,w,15);c.clip();c.fillText(l,x,y);c.restore()}
+let QRC=null;function drawQR(x,y,sz,text){if(typeof qrcode!=='function')return false;if(!QRC||QRC.t!==text){const z=qrcode(0,'M');z.addData(text);z.make();QRC={t:text,q:z}}const q=QRC.q;const n=q.getModuleCount(),ce=sz/n;c.fillStyle='#fff';rr(x-10,y-10,sz+20,sz+20,16);c.fill();c.fillStyle='#0F172A';for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))c.fillRect(x+k*ce,y+r*ce,Math.ceil(ce),Math.ceil(ce));return true}
+function sync(){const ok=!!S.name.trim();document.querySelectorAll('[data-nn]').forEach(b=>b.disabled=!ok);$('al').classList.toggle('s',!ok);$('md').textContent=ok?'ডাউনলোড':'আগে নাম দিন'}
+function save(){if(restoring)return;clearTimeout(sv0);sv0=setTimeout(()=>{if(!touched)return;const d={name:S.name,ti:S.ti,yr:S.yr,rj:S.rj,tr:[...S.tr],th:S.th,fm:S.fm,crop:{...PH},photo:PD};try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){try{d.photo='';localStorage.setItem(KEY,JSON.stringify(d))}catch(_){}}$('rs').style.display=(d.name||d.photo)?'':'none'},400)}
+['input','change','click','keydown'].forEach(v=>document.addEventListener(v,e=>{if(e.isTrusted)touched=true},true));
+let dq=0;function draw(){if(dq)return;dq=requestAnimationFrame(()=>{dq=0;paint()})}
+function paint(){save();sync();const T=TH[S.th],st=S.fm==='story',W=1080,H=st?1920:1350,top=st?250:0,CH=st?1060:900,e2=st?60:0;
+ if(cv.width!==W*QS||cv.height!==H*QS){cv.width=W*QS;cv.height=H*QS}c.setTransform(QS,0,0,QS,0,0);
+ const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,T.bg[0]);g.addColorStop(1,T.bg[1]);c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.fillStyle='rgba(255,255,255,.07)';for(let i=0;i<9;i++){c.beginPath();c.arc(i*173%W,i*271%H,90+i%3*70,0,7);c.fill()}
+ if(st){c.textAlign='center';c.fillStyle='#fff';c.font=F(700,54);c.fillText('আমি এখন সংঘের সদস্য,',W/2,120);c.fillStyle=T.g;c.fillText('আজীবন চিরকুমার',W/2,196);c.textAlign='left'}
+ c.save();c.translate(0,top);if(T.disc){c.fillStyle=T.disc;c.beginPath();c.arc(890,113,150,0,7);c.fill()}
+ c.fillStyle='#fff';c.font=F(700,74);c.fillText('চিরকুমার কার্ড',72,128);c.globalAlpha=.7;c.font='700 21px Inter,sans-serif';c.fillText('CHIROKUMAR CARD  ·  BHATRI SANGHA',76,168);c.globalAlpha=1;
+ rr(770,64,240,98,20);c.fillStyle='rgba(255,255,255,.12)';c.fill();c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=2;c.stroke();c.textAlign='center';
+ c.fillStyle='rgba(255,255,255,.7)';c.font='700 17px Inter,sans-serif';c.fillText('CARD NO.',890,96);c.fillStyle='#fff';c.font='800 36px Inter,sans-serif';c.fillText('CK-'+no,890,140);c.textAlign='left';
+ const cx=56,cy=210,cw=968;c.save();c.shadowColor='rgba(0,0,0,.4)';c.shadowBlur=50;c.shadowOffsetY=20;rr(cx,cy,cw,CH,40);c.fillStyle='#fff';c.fill();c.restore();
+ c.save();rr(cx,cy,cw,CH,40);c.clip();const hg=c.createLinearGradient(cx,0,cx+cw,0);hg.addColorStop(0,T.ac);hg.addColorStop(.5,T.g);hg.addColorStop(1,T.ac);c.fillStyle=hg;c.fillRect(cx,cy,cw,16);
+ c.strokeStyle=T.ac;c.globalAlpha=.06;c.lineWidth=1.4;for(let k=0;k<7;k++){c.beginPath();for(let i=0;i<=cw;i+=6){const y=cy+200+Math.sin(i/58+k*.55)*70;i?c.lineTo(cx+i,y):c.moveTo(cx,y)}c.stroke()}c.globalAlpha=1;c.restore();
+ const gg=c.createLinearGradient(cx,cy,cx+cw,cy+CH);['#FFF3B0','#D4A017','#FFF1A8','#B8860B'].forEach((s,i)=>gg.addColorStop(i/3,s));c.strokeStyle=gg;c.lineWidth=6;rr(cx+4,cy+4,cw-8,CH-8,36);c.stroke();
+ microLine(cx+40,cy+34,cw-80);microLine(cx+40,cy+CH-10,cw-80);goldChip(cx+cw-124,cy+44);nfc(cx+cw-176,cy+73,T.ac);
+ const px=cx+40,py=cy+56,pw=290,ph=330;c.save();rr(px,py,pw,ph,28);c.clip();
+ if(IMG)dp(c,IMG,px,py,pw,ph,PH);else{c.fillStyle='#FDE8EE';c.fillRect(px,py,pw,ph);c.fillStyle='#F3B3C5';c.beginPath();c.arc(px+pw/2,py+130,60,0,7);c.fill();c.beginPath();c.ellipse(px+pw/2,py+ph+30,126,136,0,Math.PI,0);c.fill()}
+ c.restore();rr(px,py,pw,ph,28);c.strokeStyle=T.ac;c.lineWidth=5;c.stroke();
+ const nx=px+pw+44,nw=cx+cw-44-nx;c.fillStyle='#94A3B8';c.font=F(600,23);c.fillText('নাম',nx,py+34);
+ const nt=S.name.trim()||'আপনার নাম';let fs=58;c.font=F(700,fs);while(fs>20&&c.measureText(nt).width>nw){fs-=2;c.font=F(700,fs)}c.fillStyle='#1C0610';c.fillText(fit(nt,nw),nx,py+100);
+ c.fillStyle='#94A3B8';c.font=F(600,23);c.fillText('উপাধি',nx,py+150);const tg=c.createLinearGradient(nx,0,nx+nw,0);tg.addColorStop(0,T.ac);tg.addColorStop(1,T.g);
+ c.font=F(700,29);pill(nx,py+164,fit(TI[S.ti],nw-44),tg,'#fff',F(700,29),22,56);
+ let bx=nx,by=py+248;[...S.tr].forEach(b=>{c.font=F(700,22);const w=c.measureText(b).width+30;if(bx+w>nx+nw){bx=nx;by+=46}pill(bx,by,b,'#FEF3C7','#92400E',F(700,22),15,38);bx+=w+10});
+ const ty=cy+ph+90+e2;[['সদস্যপদ',bn(S.yr)+' সাল'],['প্রস্তাব ফিরিয়েছেন',bn(S.rj)+' টি'],['মেয়াদ','আজীবন']].forEach((a,i)=>{const x=cx+40+i*310;rr(x,ty,290,112,20);c.fillStyle='#F8F1F3';c.fill();c.fillStyle='#7A6068';c.font=F(600,21);c.fillText(a[0],x+22,ty+38);c.fillStyle='#1C0610';c.font=F(700,34);c.fillText(fit(a[1],250),x+22,ty+84)});
+ const bt=ty+148+e2,sp=st?48:36;rr(cx+30,bt,cw-60,st?260:200,22);c.fillStyle='#FBF4F6';c.fill();c.fillStyle='#7A6068';c.font=F(700,20);c.fillText('কার্ডের সুবিধাসমূহ',cx+54,bt+34);
+ [['"বিয়ে কবে?" প্রশ্নে কার্ড দেখানোর অনুমতি',1],['ঘটকের ফোন না ধরার স্বাধীনতা',1],['বন্ধুর বিয়েতে সবার আগে খেতে বসা',1],['বিয়ের দাওয়াতে উপহার দেওয়া মাফ নয়',0]].forEach(([t,ok],i)=>{const x=cx+74,y=bt+78+i*sp;c.beginPath();c.arc(x,y,13,0,7);c.fillStyle=ok?'#DCFCE7':'#FEE2E2';c.fill();c.strokeStyle=ok?'#16A34A':'#DC2626';c.lineWidth=3.2;c.lineCap='round';c.beginPath();if(ok){c.moveTo(x-6,y);c.lineTo(x-2,y+4);c.lineTo(x+6,y-5)}else{c.moveTo(x-5,y-5);c.lineTo(x+5,y+5);c.moveTo(x+5,y-5);c.lineTo(x-5,y+5)}c.stroke();c.fillStyle='#334155';c.font=F(600,23);c.fillText(t,x+26,y+8)});
+ seal(cx+cw-150,cy+CH-150,100,T.ac);
+ const fy=cy+CH+80;c.fillStyle='rgba(255,255,255,.75)';c.font=F(600,28);c.fillText('কার্ড প্রদানে',76,fy);c.fillStyle=T.g;c.font=F(700,56);c.fillText('চিরকুমার ভাতৃ সংঘ',76,fy+66);
+ const qs=128,qx=W-86-qs;drawQR(qx,fy-50,qs,SITE_URL);c.textAlign='right';c.fillStyle='#fff';c.font=F(700,25);c.fillText('নিজের কার্ড বানাতে',qx-28,fy-6);c.fillText('স্ক্যান করুন',qx-28,fy+26);c.fillStyle=T.g;c.font='800 18px Inter,sans-serif';c.fillText(fit(SITE_LABEL,300),qx-28,fy+60);c.textAlign='left';
+ c.restore();c.textAlign='center';c.fillStyle='rgba(255,255,255,.6)';c.font=F(600,19);c.fillText('এটি একটি মজার কার্ড — সরকারি পরিচয়পত্র নয়',W/2,H-(st?50:32));c.textAlign='left'}
+/* export + share */
+const blob=()=>new Promise(r=>cv.toBlob(r,'image/png'));
+const cap=()=>'আমি '+(S.name.trim()||'আজীবন চিরকুমার')+', আজীবন চিরকুমার! কার্ড প্রদানে চিরকুমার ভাতৃ সংঘ।\n#চিরকুমারকার্ড';
+const fname=f=>'chirokumar-card-'+(S.name.trim().replace(/\s+/g,'-').slice(0,24)||'me')+'-'+f+'.png';
+function need(){if(S.name.trim())return 0;toast('আগে আপনার নাম লিখুন');$('nm').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>$('nm').focus(),350);return 1}
+async function saveF(f){const k=S.fm;try{S.fm=f;paint();const b=await blob(),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fname(f);document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6000)}finally{S.fm=k;paint()}}
+let DL='post';
+function openD(){$('dta').value=cap();$('dcp').textContent='ক্যাপশন কপি করুন';$('dot').classList.remove('d');$('dot').textContent=(DL==='story'?'পোস্ট':'স্টোরি')+' সাইজ ডাউনলোড';$('ovd').classList.add('s')}
+async function dl(){if(need())return;const f=S.fm;await saveF(f);DL=f;setTimeout(openD,650)}
+$('dcp').onclick=async()=>{const t=$('dta');try{await navigator.clipboard.writeText(t.value);$('dcp').textContent='কপি হয়েছে'}catch(e){t.select();toast('কপি করা যায়নি, চেপে ধরে কপি করুন')}};
+$('dot').onclick=async()=>{const o=DL==='story'?'post':'story';await saveF(o);$('dot').textContent=(o==='story'?'স্টোরি':'পোস্ট')+' সাইজ নেমেছে'};
+const canF=()=>{try{return!!(navigator.canShare&&navigator.canShare({files:[new File([''],'a.png',{type:'image/png'})]}))}catch(e){return false}};
+function setSh(t){const e=$('sh');e.querySelector('span').textContent=t;e.classList.add('s')}
+async function shareImg(text){if(need())return;paint();const b=await blob(),f=new File([b],fname(S.fm),{type:'image/png'});try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],text:typeof text==='string'?text:cap()});return}}catch(e){if(e&&e.name==='AbortError')return}try{await navigator.clipboard.writeText(cap());toast('ক্যাপশন কপি হয়েছে, ছবি ডাউনলোড করে পোস্ট করুন')}catch(e){}dl()}
+async function shareFb(){if(need())return;if(canF()){shareImg();return}paint();try{if(!(navigator.clipboard&&window.ClipboardItem))throw 0;await navigator.clipboard.write([new ClipboardItem({'image/png':blob()})]);setSh('ছবি কপি হয়েছে। Facebook-এ নতুন পোস্টে Ctrl+V চাপুন।')}catch(e){await dl();setSh('ছবি ডাউনলোড হয়েছে। Facebook-এ নতুন পোস্টে সেই ছবিটা বেছে নিন।')}window.open('https://www.facebook.com/','_blank','noopener')}
+function shareWa(){if(need())return;if(canF()){shareImg(cap());return}window.open('https://wa.me/?text='+encodeURIComponent(cap()),'_blank','noopener')}
+$('bd').onclick=$('md').onclick=dl;$('bf').onclick=shareFb;$('bw').onclick=shareWa;$('bs').onclick=$('ms').onclick=()=>shareImg();
+$('mpv').onclick=()=>{paint();$('pi').src=cv.toDataURL('image/png');$('ovp').classList.add('s');if(document.activeElement&&document.activeElement.blur)document.activeElement.blur()};
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{b.dataset.c==='ovc'?closeCrop(false):$(b.dataset.c).classList.remove('s')});
+document.querySelectorAll('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.id==='ovc'?closeCrop(false):o.classList.remove('s')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.dd.o').forEach(d=>{d.classList.remove('o');d.querySelector('.dd-b').focus()});if($('ovc').classList.contains('s'))closeCrop(false);document.querySelectorAll('.ov.s').forEach(o=>o.classList.remove('s'))}});
+let rsT=0;$('rs').onclick=()=>{if(!rsT){$('rs').textContent='নিশ্চিত? আবার চাপুন';rsT=setTimeout(()=>{rsT=0;$('rs').textContent='সব মুছে নতুন করে শুরু করুন'},3000);return}try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+$('go').onclick=()=>$('app').scrollIntoView({behavior:'smooth'});
+function restore(){let d=null;try{d=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}if(!d)return;restoring=true;
+ S.name=d.name||'';$('nm').value=S.name;if(TI[d.ti])S.ti=d.ti;if(d.yr>=1990&&d.yr<=Y)S.yr=d.yr;setRj(d.rj||0);(d.tr||[]).filter(t=>TR.includes(t)).slice(0,4).forEach(t=>S.tr.add(t));if(TH[d.th])S.th=d.th;if(d.fm==='story')S.fm='story';
+ DDF.dt();DDF.dy();paintTr();paintTh();paintFm();restoring=false;
+ if(d.photo){PD=d.photo;const im=new Image();im.onload=()=>{IMG=im;Object.assign(PH,d.crop||{});$('fb').lastChild.textContent='ছবি বদলান';$('pr').style.display='inline-flex';$('pe').style.display=d.photo.indexOf('data:image/svg')===0?'none':'inline-flex';thumb();draw()};im.src=d.photo}
+ if(S.name||d.photo){$('rs').style.display='';toast('আগের তথ্য ফিরিয়ে আনা হয়েছে')}}
+(function(){const inn=$('in'),bx=$('bx'),L=[...$('st').children],NM='তাসফিকুল আলম পাবেল',Q='আজীবন',tm=[];let run=0,vis=true;
+ const fitS=()=>inn.style.transform='scale('+bx.clientWidth/520+')';fitS();addEventListener('resize',fitS);
+ const on=n=>inn.classList.add('c'+n),at=(ms,f)=>tm.push(setTimeout(f,ms)),stop=()=>{tm.forEach(clearTimeout);tm.length=0},grp=g=>L.forEach((l,i)=>{l.classList.toggle('on',i+1===g);l.classList.toggle('dn',i+1<g)});
+ function play(){stop();const my=++run;inn.className='in';$('hn').textContent='';$('hq').textContent='';document.querySelectorAll('.dp .o').forEach(o=>o.classList.remove('on'));grp(0);
+  at(100,()=>{on(1);grp(1)});at(450,()=>on(2));for(let i=1;i<=NM.length;i++)at(600+i*90,()=>$('hn').textContent=NM.slice(0,i));
+  at(1000,()=>{on(3);grp(2)});for(let j=1;j<=Q.length;j++)at(1100+j*110,()=>$('hq').textContent=Q.slice(0,j));at(1900,()=>document.querySelector('.dp .o1').classList.add('on'));
+  at(2300,()=>on(4));at(2700,()=>on(5));at(3100,()=>on(6));at(3400,()=>on(7));at(4100,()=>on(8));at(4900,()=>{on(9);grp(3)});at(6700,()=>on(10));at(7200,()=>on(11));at(10200,()=>inn.classList.add('out'));at(10900,()=>{if(vis&&my===run)play()})}
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){$('hn').textContent=NM;for(let n=1;n<=11;n++)on(n);document.querySelector('.dp').style.display='none';grp(3)}
+ else{play();new IntersectionObserver(e=>{vis=e[0].isIntersecting;vis?play():stop()},{threshold:.2}).observe($('stg'))}})();
+
+
+(function(){const ovs=[...document.querySelectorAll('.ov')],open=()=>ovs.filter(o=>o.classList.contains('s'));let pushed=false,from=null;
+ ovs.forEach(o=>{let was=false;new MutationObserver(()=>{const is=o.classList.contains('s');if(is===was)return;was=is;
+  if(is){from=document.activeElement;if(!pushed){pushed=true;try{history.pushState({ov:1},'')}catch(e){}}const f=o.querySelector('button,textarea,input');if(f)setTimeout(()=>f.focus(),30)}
+  else{if(!open().length&&pushed){pushed=false;try{if(history.state&&history.state.ov)history.back()}catch(e){}}if(from&&from.focus&&document.contains(from))from.focus()}}).observe(o,{attributes:true,attributeFilter:['class']})});
+ addEventListener('popstate',()=>{if(!open().length)return;pushed=false;open().forEach(o=>o.id==='ovc'?closeCrop(false):o.classList.remove('s'))})})();
+document.querySelectorAll('.dd').forEach(d=>new MutationObserver(()=>d.querySelector('.dd-b').setAttribute('aria-expanded',d.classList.contains('o'))).observe(d,{attributes:true,attributeFilter:['class']}));
+paintTh();paintFm();restore();
+Promise.all([document.fonts.load(F(700,40),'Pabel চিরকুমার'),document.fonts.load(F(600,24),'নাম Card'),document.fonts.load('800 36px Inter','CK-0123')]).finally(()=>{SC=null;draw()});draw();
+</script></body></html>
