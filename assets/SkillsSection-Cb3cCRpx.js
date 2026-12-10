@@ -1,4 +1,4 @@
-import{d as e,f as t,o as n}from"./index-DmyHDPMC.js";import{i as r}from"./profile-D031CD1p.js";var i=e(`wrench`,[[`path`,{d:`M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z`,key:`1ngwbx`}]]),a=t(),o=n(),s=[`var(--accent-primary)`,`var(--accent-secondary)`,`var(--accent-sage)`,`var(--accent-amber)`,`var(--accent-primary)`],c=`
+import{d as e,f as t,o as n}from"./index-CTx1Xt9K.js";import{i as r}from"./profile-D031CD1p.js";var i=e(`wrench`,[[`path`,{d:`M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z`,key:`1ngwbx`}]]),a=t(),o=n(),s=[`var(--accent-primary)`,`var(--accent-secondary)`,`var(--accent-sage)`,`var(--accent-amber)`,`var(--accent-primary)`],c=`
 .sk{--sk-w:300px}
 .sk-board{display:grid;grid-template-columns:1fr;gap:28px;margin-top:40px}
 .sk-tabs{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -16px;padding:2px 16px 10px;scrollbar-width:none}
